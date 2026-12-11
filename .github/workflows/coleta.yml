@@ -31,6 +31,8 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Coletar
         run: python -m coletor ${{ github.event.inputs.grupo }}
+        timeout-minutes: 45
+        continue-on-error: true   # se estourar o tempo, grava o que já foi coletado
       - name: Salvar dados no repositório
         run: |
           git config user.name "cafe-bot"

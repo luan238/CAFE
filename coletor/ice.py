@@ -65,7 +65,7 @@ def diario(dias, so_um=False):
         if dia.weekday() >= 5:
             continue
         try:
-            arq = baixar(BASE + f"coffee_cert_stock_{dia:%Y%m%d}.xls", tentativas=1).content
+            arq = baixar(BASE + f"coffee_cert_stock_{dia:%Y%m%d}.xls", tentativas=1, timeout=15).content
         except Exception:  # noqa: BLE001
             continue
         lin += _longo(pd.read_excel(io.BytesIO(arq), header=None), {"data": dia.isoformat()})

@@ -22,7 +22,8 @@ def baixar(url, tentativas=3, **kw):
             return r
         except Exception as e:  # noqa: BLE001
             erro = e
-            time.sleep(3 * (i + 1))
+            if i < tentativas - 1:
+                time.sleep(3 * (i + 1))
     raise erro
 
 

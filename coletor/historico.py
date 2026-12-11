@@ -40,8 +40,9 @@ def pracas():
 
 def coletar():
     falhas = []
-    for nome, f in (("praças", pracas), ("ICE diário", lambda: [] if ice.diario(400) else ["sem relatórios"]),
-                    ("OIC", lambda: ico.coletar(60))):
+    for nome, f in (("praças", pracas), ("OIC", lambda: ico.coletar(60)),
+                    ("ICE diário", lambda: [] if ice.diario(370) else ["sem relatórios"])):
+        print("==", nome, flush=True)
         try:
             falhas += f() or []
         except Exception as e:  # noqa: BLE001
