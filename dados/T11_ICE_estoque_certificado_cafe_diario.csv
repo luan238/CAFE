@@ -1,51 +1,16 @@
 data,linha,porto,sacas
-2026-12-11,Brazil,ANT,327417
-2026-12-11,Brazil,ANT,327417
-2026-12-11,Brazil,ANT,10809
-2026-12-11,Brazil,ANT,20277
 2026-12-11,Brazil,ANT,124755
 2026-12-11,Brazil,BAR,0
-2026-12-11,Brazil,BAR,0
-2026-12-11,Brazil,BAR,0
-2026-12-11,Brazil,BAR,0
-2026-12-11,Brazil,BAR,0
-2026-12-11,Brazil,HA/BR,0
-2026-12-11,Brazil,HA/BR,0
-2026-12-11,Brazil,HA/BR,0
-2026-12-11,Brazil,HA/BR,0
 2026-12-11,Brazil,HA/BR,1600
 2026-12-11,Brazil,HOU,0
-2026-12-11,Brazil,HOU,327417
-2026-12-11,Brazil,HOU,0
-2026-12-11,Brazil,HOU,0
-2026-12-11,Brazil,HOU,0
-2026-12-11,Brazil,MIAMI,0
-2026-12-11,Brazil,MIAMI,0
-2026-12-11,Brazil,MIAMI,0
 2026-12-11,Brazil,MIAMI,0
 2026-12-11,Brazil,NOLA,0
-2026-12-11,Brazil,NOLA,0
-2026-12-11,Brazil,NOLA,0
-2026-12-11,Brazil,NOLA,0
 2026-12-11,Brazil,NY,0
-2026-12-11,Brazil,NY,0
-2026-12-11,Brazil,NY,0
-2026-12-11,Brazil,NY,0
-2026-12-11,Brazil,Total,327417
-2026-12-11,Brazil,Total,10809
-2026-12-11,Brazil,Total,20277
 2026-12-11,Brazil,Total,126355
 2026-12-11,Brazil,VA,0
-2026-12-11,Brazil,VA,0
-2026-12-11,Brazil,VA,0
-2026-12-11,Brazil,VA,0
-2026-12-11,Burundi,ANT,640
 2026-12-11,Burundi,ANT,640
 2026-12-11,Burundi,BAR,0
-2026-12-11,Burundi,BAR,0
 2026-12-11,Burundi,HA/BR,0
-2026-12-11,Burundi,HA/BR,0
-2026-12-11,Burundi,HOU,0
 2026-12-11,Burundi,HOU,640
 2026-12-11,Burundi,MIAMI,0
 2026-12-11,Burundi,NOLA,0
@@ -53,12 +18,8 @@ data,linha,porto,sacas
 2026-12-11,Burundi,Total,640
 2026-12-11,Burundi,VA,0
 2026-12-11,Colombia,ANT,25
-2026-12-11,Colombia,ANT,25
-2026-12-11,Colombia,BAR,0
 2026-12-11,Colombia,BAR,0
 2026-12-11,Colombia,HA/BR,0
-2026-12-11,Colombia,HA/BR,0
-2026-12-11,Colombia,HOU,0
 2026-12-11,Colombia,HOU,25
 2026-12-11,Colombia,MIAMI,0
 2026-12-11,Colombia,NOLA,0
@@ -74,13 +35,9 @@ data,linha,porto,sacas
 2026-12-11,Guatemala,NY,0
 2026-12-11,Guatemala,Total,275
 2026-12-11,Guatemala,VA,0
-2026-12-11,Honduras,ANT,750
 2026-12-11,Honduras,ANT,500
 2026-12-11,Honduras,BAR,0
-2026-12-11,Honduras,BAR,0
 2026-12-11,Honduras,HA/BR,0
-2026-12-11,Honduras,HA/BR,0
-2026-12-11,Honduras,HOU,25082
 2026-12-11,Honduras,HOU,500
 2026-12-11,Honduras,MIAMI,897
 2026-12-11,Honduras,NOLA,1150
@@ -88,12 +45,8 @@ data,linha,porto,sacas
 2026-12-11,Honduras,Total,27879
 2026-12-11,Honduras,VA,0
 2026-12-11,India,ANT,1939
-2026-12-11,India,ANT,1939
-2026-12-11,India,BAR,0
 2026-12-11,India,BAR,0
 2026-12-11,India,HA/BR,284
-2026-12-11,India,HA/BR,284
-2026-12-11,India,HOU,0
 2026-12-11,India,HOU,2223
 2026-12-11,India,MIAMI,285
 2026-12-11,India,NOLA,0
@@ -101,12 +54,8 @@ data,linha,porto,sacas
 2026-12-11,India,Total,2508
 2026-12-11,India,VA,0
 2026-12-11,Kenya,ANT,955
-2026-12-11,Kenya,ANT,955
-2026-12-11,Kenya,BAR,0
 2026-12-11,Kenya,BAR,0
 2026-12-11,Kenya,HA/BR,1149
-2026-12-11,Kenya,HA/BR,1149
-2026-12-11,Kenya,HOU,0
 2026-12-11,Kenya,HOU,2104
 2026-12-11,Kenya,MIAMI,0
 2026-12-11,Kenya,NOLA,0
@@ -114,12 +63,8 @@ data,linha,porto,sacas
 2026-12-11,Kenya,Total,2104
 2026-12-11,Kenya,VA,0
 2026-12-11,Mexico,ANT,795
-2026-12-11,Mexico,ANT,795
-2026-12-11,Mexico,BAR,0
 2026-12-11,Mexico,BAR,0
 2026-12-11,Mexico,HA/BR,0
-2026-12-11,Mexico,HA/BR,0
-2026-12-11,Mexico,HOU,0
 2026-12-11,Mexico,HOU,795
 2026-12-11,Mexico,MIAMI,0
 2026-12-11,Mexico,NOLA,392
@@ -127,12 +72,8 @@ data,linha,porto,sacas
 2026-12-11,Mexico,Total,1187
 2026-12-11,Mexico,VA,0
 2026-12-11,Nicaragua,ANT,707
-2026-12-11,Nicaragua,ANT,707
-2026-12-11,Nicaragua,BAR,0
 2026-12-11,Nicaragua,BAR,0
 2026-12-11,Nicaragua,HA/BR,0
-2026-12-11,Nicaragua,HA/BR,0
-2026-12-11,Nicaragua,HOU,0
 2026-12-11,Nicaragua,HOU,707
 2026-12-11,Nicaragua,MIAMI,0
 2026-12-11,Nicaragua,NOLA,0
@@ -140,12 +81,8 @@ data,linha,porto,sacas
 2026-12-11,Nicaragua,Total,707
 2026-12-11,Nicaragua,VA,0
 2026-12-11,Papua New Guinea,ANT,1353
-2026-12-11,Papua New Guinea,ANT,1353
-2026-12-11,Papua New Guinea,BAR,0
 2026-12-11,Papua New Guinea,BAR,0
 2026-12-11,Papua New Guinea,HA/BR,288
-2026-12-11,Papua New Guinea,HA/BR,288
-2026-12-11,Papua New Guinea,HOU,0
 2026-12-11,Papua New Guinea,HOU,1641
 2026-12-11,Papua New Guinea,MIAMI,0
 2026-12-11,Papua New Guinea,NOLA,0
@@ -153,25 +90,17 @@ data,linha,porto,sacas
 2026-12-11,Papua New Guinea,Total,1641
 2026-12-11,Papua New Guinea,VA,0
 2026-12-11,Peru,ANT,10976
-2026-12-11,Peru,ANT,10976
-2026-12-11,Peru,BAR,0
 2026-12-11,Peru,BAR,0
 2026-12-11,Peru,HA/BR,248
-2026-12-11,Peru,HA/BR,248
-2026-12-11,Peru,HOU,0
 2026-12-11,Peru,HOU,11224
 2026-12-11,Peru,MIAMI,1500
 2026-12-11,Peru,NOLA,0
 2026-12-11,Peru,NY,0
 2026-12-11,Peru,Total,12724
 2026-12-11,Peru,VA,0
-2026-12-11,Rwanda,ANT,2607
 2026-12-11,Rwanda,ANT,1134
 2026-12-11,Rwanda,BAR,0
-2026-12-11,Rwanda,BAR,0
 2026-12-11,Rwanda,HA/BR,0
-2026-12-11,Rwanda,HA/BR,0
-2026-12-11,Rwanda,HOU,0
 2026-12-11,Rwanda,HOU,1134
 2026-12-11,Rwanda,MIAMI,0
 2026-12-11,Rwanda,NOLA,0
@@ -179,65 +108,26 @@ data,linha,porto,sacas
 2026-12-11,Rwanda,Total,2607
 2026-12-11,Rwanda,VA,0
 2026-12-11,Tanzania,ANT,2280
-2026-12-11,Tanzania,ANT,2280
 2026-12-11,Tanzania,BAR,0
-2026-12-11,Tanzania,BAR,0
-2026-12-11,Tanzania,HA/BR,1155
 2026-12-11,Tanzania,HA/BR,580
-2026-12-11,Tanzania,HOU,0
 2026-12-11,Tanzania,HOU,2860
 2026-12-11,Tanzania,MIAMI,0
 2026-12-11,Tanzania,NOLA,0
 2026-12-11,Tanzania,NY,0
 2026-12-11,Tanzania,Total,3435
 2026-12-11,Tanzania,VA,0
-2026-12-11,Total in Bags,ANT,374922
-2026-12-11,Total in Bags,ANT,373199
-2026-12-11,Total in Bags,ANT,10809
-2026-12-11,Total in Bags,ANT,20277
 2026-12-11,Total in Bags,ANT,124755
 2026-12-11,Total in Bags,BAR,0
-2026-12-11,Total in Bags,BAR,0
-2026-12-11,Total in Bags,BAR,0
-2026-12-11,Total in Bags,BAR,0
-2026-12-11,Total in Bags,BAR,0
-2026-12-11,Total in Bags,HA/BR,5874
-2026-12-11,Total in Bags,HA/BR,5299
-2026-12-11,Total in Bags,HA/BR,0
-2026-12-11,Total in Bags,HA/BR,0
 2026-12-11,Total in Bags,HA/BR,1600
-2026-12-11,Total in Bags,HOU,25357
-2026-12-11,Total in Bags,HOU,378498
 2026-12-11,Total in Bags,HOU,0
-2026-12-11,Total in Bags,HOU,0
-2026-12-11,Total in Bags,HOU,0
-2026-12-11,Total in Bags,MIAMI,5932
 2026-12-11,Total in Bags,MIAMI,0
-2026-12-11,Total in Bags,MIAMI,0
-2026-12-11,Total in Bags,MIAMI,0
-2026-12-11,Total in Bags,NOLA,1542
 2026-12-11,Total in Bags,NOLA,0
-2026-12-11,Total in Bags,NOLA,0
-2026-12-11,Total in Bags,NOLA,0
-2026-12-11,Total in Bags,NY,250
 2026-12-11,Total in Bags,NY,0
-2026-12-11,Total in Bags,NY,0
-2026-12-11,Total in Bags,NY,0
-2026-12-11,Total in Bags,Total,413877
-2026-12-11,Total in Bags,Total,10809
-2026-12-11,Total in Bags,Total,20277
 2026-12-11,Total in Bags,Total,126355
 2026-12-11,Total in Bags,VA,0
-2026-12-11,Total in Bags,VA,0
-2026-12-11,Total in Bags,VA,0
-2026-12-11,Total in Bags,VA,0
-2026-12-11,Uganda,ANT,24478
 2026-12-11,Uganda,ANT,24478
 2026-12-11,Uganda,BAR,0
-2026-12-11,Uganda,BAR,0
 2026-12-11,Uganda,HA/BR,0
-2026-12-11,Uganda,HA/BR,0
-2026-12-11,Uganda,HOU,0
 2026-12-11,Uganda,HOU,24478
 2026-12-11,Uganda,MIAMI,0
 2026-12-11,Uganda,NOLA,0
@@ -245,12 +135,8 @@ data,linha,porto,sacas
 2026-12-11,Uganda,Total,24478
 2026-12-11,Uganda,VA,0
 2026-12-11,Venezuela,ANT,0
-2026-12-11,Venezuela,ANT,0
-2026-12-11,Venezuela,BAR,0
 2026-12-11,Venezuela,BAR,0
 2026-12-11,Venezuela,HA/BR,2750
-2026-12-11,Venezuela,HA/BR,2750
-2026-12-11,Venezuela,HOU,0
 2026-12-11,Venezuela,HOU,2750
 2026-12-11,Venezuela,MIAMI,3250
 2026-12-11,Venezuela,NOLA,0

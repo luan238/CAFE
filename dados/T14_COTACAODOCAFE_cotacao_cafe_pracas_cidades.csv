@@ -1,0 +1,182 @@
+data,praca,uf,regiao,tipo,rs_saca,pagina
+2026-12-11,"Café Arábica-1,04%",,,,1650.52,cafe-arabica
+2026-12-11,Adrianópolis,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-adrianopolis-pr
+2026-12-11,Afonso Cláudio,ES,Região Central do ES,arábica,1490.0,cafe-arabica-afonso-claudio-es
+2026-12-11,Alfenas,MG,Sul de Minas,arábica,1630.81,cafe-arabica-alfenas-mg
+2026-12-11,Alterosa,MG,Sul de Minas,arábica,1630.81,cafe-arabica-alterosa-mg
+2026-12-11,Altinópolis,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-altinopolis-sp
+2026-12-11,Andradina,SP,Noroeste Paulista,arábica,1705.5,cafe-arabica-andradina-sp
+2026-12-11,Andrelândia,MG,Sul de Minas,arábica,1630.81,cafe-arabica-andrelandia-mg
+2026-12-11,Angical,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-angical-ba
+2026-12-11,Apucarana,PR,Norte do Paraná,arábica,1357.5,cafe-arabica-apucarana-pr
+2026-12-11,Araçatuba,SP,Noroeste Paulista,arábica,1705.5,cafe-arabica-aracatuba-sp
+2026-12-11,Araguari,MG,Cerrado Mineiro,arábica,1800.0,cafe-arabica-araguari-mg
+2026-12-11,Araxá,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-araxa-mg
+2026-12-11,Baianópolis,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-baianopolis-ba
+2026-12-11,Barra do Choça,BA,Planalto da Bahia,arábica,1586.56,cafe-arabica-barra-do-choca-ba
+2026-12-11,Barreiras,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-barreiras-ba
+2026-12-11,Barretos,SP,Norte Paulista,arábica,1705.5,cafe-arabica-barretos-sp
+2026-12-11,Batatais,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-batatais-sp
+2026-12-11,Birigui,SP,Noroeste Paulista,arábica,1705.5,cafe-arabica-birigui-sp
+2026-12-11,Boa Esperança,MG,Sul de Minas,arábica,1582.01,cafe-arabica-boa-esperanca-mg
+2026-12-11,Bocaiúva do Sul,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-bocaiuva-do-sul-pr
+2026-12-11,Bom Jesus da Penha,MG,Sul de Minas,arábica,1630.81,cafe-arabica-bom-jesus-da-penha-mg
+2026-12-11,Brasília,DF,Distrito Federal,arábica,1655.0,cafe-arabica-brasilia-df
+2026-12-11,Brejetuba,ES,Região Central do ES,arábica,1490.0,cafe-arabica-brejetuba-es
+2026-12-11,Brejolândia,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-brejolandia-ba
+2026-12-11,Cabo Verde,MG,Sul de Minas,arábica,1582.01,cafe-arabica-cabo-verde-mg
+2026-12-11,Caconde,SP,Média Mogiana,arábica,1582.01,cafe-arabica-caconde-sp
+2026-12-11,Caldas,MG,Sul de Minas,arábica,1630.81,cafe-arabica-caldas-mg
+2026-12-11,Campestre,MG,Sul de Minas,arábica,1630.81,cafe-arabica-campestre-mg
+2026-12-11,Campo Mourão,PR,Centro-Oeste do Paraná,arábica,1650.52,cafe-arabica-campo-mourao-pr
+2026-12-11,Campos Altos,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-campos-altos-mg
+2026-12-11,Campos Gerais,MG,Sul de Minas,arábica,1745.0,cafe-arabica-campos-gerais-mg
+2026-12-11,Canápolis,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-canapolis-ba
+2026-12-11,Capetinga,MG,Sul de Minas,arábica,1630.81,cafe-arabica-capetinga-mg
+2026-12-11,Caratinga,MG,Matas de Minas,arábica,1582.01,cafe-arabica-caratinga-mg
+2026-12-11,Cariacica,ES,Região Central do ES,arábica,1490.0,cafe-arabica-cariacica-es
+2026-12-11,Carlópolis,PR,Norte Pioneiro,arábica,1586.56,cafe-arabica-carlopolis-pr
+2026-12-11,Carmo de Minas,MG,Mantiqueira de Minas,arábica,1582.01,cafe-arabica-carmo-de-minas-mg
+2026-12-11,Carmo do Paranaíba,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-carmo-do-paranaiba-mg
+2026-12-11,Catolândia,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-catolandia-ba
+2026-12-11,Cerro Azul,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-cerro-azul-pr
+2026-12-11,Cocos,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-cocos-ba
+2026-12-11,Coribe,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-coribe-ba
+2026-12-11,Cornélio Procópio,PR,Norte Pioneiro,arábica,1340.0,cafe-arabica-cornelio-procopio-pr
+2026-12-11,Coromandel,MG,Cerrado Mineiro,arábica,1582.01,cafe-arabica-coromandel-mg
+2026-12-11,Correntina,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-correntina-ba
+2026-12-11,Cotegipe,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-cotegipe-ba
+2026-12-11,Cristais Paulista,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-cristais-paulista-sp
+2026-12-11,Cristópolis,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-cristopolis-ba
+2026-12-11,Distrito Federalarábica,,,,1650.52,cafe-arabica-distrito-federal
+2026-12-11,Domingos Martins,ES,Região Central do ES,arábica,1493.0,cafe-arabica-domingos-martins-es
+2026-12-11,Dores do Rio Preto,ES,Sul do ES (Caparaó),arábica,1490.0,cafe-arabica-dores-do-rio-preto-es
+2026-12-11,Doutor Ulysses,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-doutor-ulysses-pr
+2026-12-11,Encruzilhada,BA,Planalto da Bahia,arábica,1586.56,cafe-arabica-encruzilhada-ba
+2026-12-11,Espera Feliz,MG,Matas de Minas,arábica,1582.01,cafe-arabica-espera-feliz-mg
+2026-12-11,Espírito Santo do Pinhal,SP,Média Mogiana,arábica,1582.01,cafe-arabica-espirito-santo-do-pinhal-sp
+2026-12-11,Formosa do Rio Preto,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-formosa-do-rio-preto-ba
+2026-12-11,Fortaleza de Minas,MG,Sul de Minas,arábica,1630.81,cafe-arabica-fortaleza-de-minas-mg
+2026-12-11,Franca,SP,Alta Mogiana,arábica,1700.0,cafe-arabica-franca-sp
+2026-12-11,Garça,SP,Alta Paulista,arábica,1582.01,cafe-arabica-garca-sp
+2026-12-11,Goiânia,GO,Centro Goiano,arábica,1700.0,cafe-arabica-goiania-go
+2026-12-11,Goiásarábica,,,,1650.52,cafe-arabica-goias
+2026-12-11,Guaçuí,ES,Sul do ES (Caparaó),arábica,1490.0,cafe-arabica-guacui-es
+2026-12-11,Guaxupé,MG,Sul de Minas,arábica,1688.0,cafe-arabica-guaxupe-mg
+2026-12-11,Ibiá,MG,Cerrado Mineiro,arábica,1582.01,cafe-arabica-ibia-mg
+2026-12-11,Ibicoara,BA,Chapada Diamantina,arábica,1586.56,cafe-arabica-ibicoara-ba
+2026-12-11,Ibitirama,ES,Sul do ES (Caparaó),arábica,1493.0,cafe-arabica-ibitirama-es
+2026-12-11,Ilha Solteira,SP,Noroeste Paulista,arábica,1705.5,cafe-arabica-ilha-solteira-sp
+2026-12-11,Irapuã,SP,Noroeste Paulista,arábica,1705.5,cafe-arabica-irapua-sp
+2026-12-11,Irupi,ES,Sul do ES (Caparaó),arábica,1490.0,cafe-arabica-irupi-es
+2026-12-11,Itaguaçu,ES,Região Central do ES,arábica,1650.52,cafe-arabica-itaguacu-es
+2026-12-11,Itajubá,MG,Sul de Minas,arábica,1630.81,cafe-arabica-itajuba-mg
+2026-12-11,Itaperuçu,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-itaperucu-pr
+2026-12-11,Itaú de Minas,MG,Sul de Minas,arábica,1630.81,cafe-arabica-itau-de-minas-mg
+2026-12-11,Iúna,ES,Sul do ES (Caparaó),arábica,1490.0,cafe-arabica-iuna-es
+2026-12-11,Ivaiporã,PR,Norte do Paraná,arábica,1355.0,cafe-arabica-ivaipora-pr
+2026-12-11,Jaborandi,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-jaborandi-ba
+2026-12-11,Jacarezinho,PR,Norte Pioneiro,arábica,1523.59,cafe-arabica-jacarezinho-pr
+2026-12-11,Jacutinga,MG,Sul de Minas,arábica,1630.81,cafe-arabica-jacutinga-mg
+2026-12-11,Jeriquara,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-jeriquara-sp
+2026-12-11,Lajinha,MG,Matas de Minas,arábica,1582.01,cafe-arabica-lajinha-mg
+2026-12-11,Lavras,MG,Campo das Vertentes,arábica,1630.81,cafe-arabica-lavras-mg
+2026-12-11,Londrina,PR,Norte do Paraná,arábica,1357.51,cafe-arabica-londrina-pr
+2026-12-11,Luís Eduardo Magalhães,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-luis-eduardo-magalhaes-ba
+2026-12-11,Machado,MG,Sul de Minas,arábica,1730.0,cafe-arabica-machado-mg
+2026-12-11,Manhuaçu,MG,Matas de Minas,arábica,1682.0,cafe-arabica-manhuacu-mg
+2026-12-11,Manhumirim,MG,Matas de Minas,arábica,1582.01,cafe-arabica-manhumirim-mg
+2026-12-11,Mansidão,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-mansidao-ba
+2026-12-11,Mantenópolis,ES,Noroeste capixaba,arábica,1490.0,cafe-arabica-mantenopolis-es
+2026-12-11,Marília,SP,Alta Paulista,arábica,1586.56,cafe-arabica-marilia-sp
+2026-12-11,Maringá,PR,Norte do Paraná,arábica,1605.0,cafe-arabica-maringa-pr
+2026-12-11,Mimoso do Sul,ES,Sul do ES (Caparaó),arábica,1493.0,cafe-arabica-mimoso-do-sul-es
+2026-12-11,Minas Gerais,,,arábica,1810.0,cafe-arabica-minas-gerais
+2026-12-11,Monte Carmelo,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-monte-carmelo-mg
+2026-12-11,Mucugê,BA,Chapada Diamantina,arábica,1586.56,cafe-arabica-mucuge-ba
+2026-12-11,Muniz Freire,ES,Sul do ES (Caparaó),arábica,1490.0,cafe-arabica-muniz-freire-es
+2026-12-11,Nepomuceno,MG,Sul de Minas,arábica,1582.01,cafe-arabica-nepomuceno-mg
+2026-12-11,Oeste da Bahia,,Oeste da Bahia,arábica,1530.0,cafe-arabica-oeste-da-bahia
+2026-12-11,Ourinhos,SP,Médio Paranapanema,arábica,1550.0,cafe-arabica-ourinhos-sp
+2026-12-11,Ouro Fino,MG,Sul de Minas,arábica,1630.81,cafe-arabica-ouro-fino-mg
+2026-12-11,Paraguaçu,MG,Sul de Minas,arábica,1582.01,cafe-arabica-paraguacu-mg
+2026-12-11,Paraisópolis,MG,Sul de Minas,arábica,1630.81,cafe-arabica-paraisopolis-mg
+2026-12-11,Paranáarábica,,,,1650.52,cafe-arabica-parana
+2026-12-11,Paranavaí,PR,Noroeste do Paraná,arábica,1400.0,cafe-arabica-paranavai-pr
+2026-12-11,Patos de Minas,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-patos-de-minas-mg
+2026-12-11,Patrocínio,MG,Cerrado Mineiro,arábica,1810.0,cafe-arabica-patrocinio-mg
+2026-12-11,Patrocínio Paulista,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-patrocinio-paulista-sp
+2026-12-11,Pedregulho,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-pedregulho-sp
+2026-12-11,Piatã,BA,Chapada Diamantina,arábica,1586.56,cafe-arabica-piata-ba
+2026-12-11,Piranguçu,MG,Sul de Minas,arábica,1630.81,cafe-arabica-pirangucu-mg
+2026-12-11,Poço Fundo,MG,Sul de Minas,arábica,1630.81,cafe-arabica-poco-fundo-mg
+2026-12-11,Poços de Caldas,MG,Sul de Minas,arábica,1690.0,cafe-arabica-pocos-de-caldas-mg
+2026-12-11,Restinga,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-restinga-sp
+2026-12-11,Riachão das Neves,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-riachao-das-neves-ba
+2026-12-11,Ribeirão Claro,PR,Norte Pioneiro,arábica,1586.56,cafe-arabica-ribeirao-claro-pr
+2026-12-11,Rifaina,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-rifaina-sp
+2026-12-11,Rio Branco do Sul,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-rio-branco-do-sul-pr
+2026-12-11,Rio de Janeiroarábica,,,,1650.52,cafe-arabica-rio-de-janeiro
+2026-12-11,Rio Paranaíba,MG,Cerrado Mineiro,arábica,1582.01,cafe-arabica-rio-paranaiba-mg
+2026-12-11,Santa Maria da Vitória,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-santa-maria-da-vitoria-ba
+2026-12-11,Santa Rita de Cássia,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-santa-rita-de-cassia-ba
+2026-12-11,Santa Teresa,ES,Região Central do ES,arábica,1650.52,cafe-arabica-santa-teresa-es
+2026-12-11,Santana,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-santana-ba
+2026-12-11,Santo Antônio do Amparo,MG,Sul de Minas,arábica,1582.01,cafe-arabica-santo-antonio-do-amparo-mg
+2026-12-11,São Desidério,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-sao-desiderio-ba
+2026-12-11,São Félix do Coribe,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-sao-felix-do-coribe-ba
+2026-12-11,São Gotardo,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-sao-gotardo-mg
+2026-12-11,São João da Boa Vista,SP,Média Mogiana,arábica,1835.0,cafe-arabica-sao-joao-da-boa-vista-sp
+2026-12-11,São José da Bela Vista,SP,Alta Mogiana,arábica,1705.5,cafe-arabica-sao-jose-da-bela-vista-sp
+2026-12-11,São Pauloarábica,,,,1700.0,cafe-arabica-sao-paulo
+2026-12-11,São Paulo,SP,Capital paulista,arábica,1655.89,cafe-arabica-sao-paulo-sp
+2026-12-11,São Sebastião da Grama,SP,Média Mogiana,arábica,1582.01,cafe-arabica-sao-sebastiao-da-grama-sp
+2026-12-11,São Vicente de Minas,MG,Sul de Minas,arábica,1630.81,cafe-arabica-sao-vicente-de-minas-mg
+2026-12-11,Seritinga,MG,Sul de Minas,arábica,1630.81,cafe-arabica-seritinga-mg
+2026-12-11,Serra do Salitre,MG,Cerrado Mineiro,arábica,1672.22,cafe-arabica-serra-do-salitre-mg
+2026-12-11,Serra Dourada,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-serra-dourada-ba
+2026-12-11,Serrania,MG,Sul de Minas,arábica,1630.81,cafe-arabica-serrania-mg
+2026-12-11,Serranos,MG,Sul de Minas,arábica,1630.81,cafe-arabica-serranos-mg
+2026-12-11,Tabocas do Brejo Velho,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-tabocas-do-brejo-velho-ba
+2026-12-11,Três Corações,MG,Sul de Minas,arábica,1630.81,cafe-arabica-tres-coracoes-mg
+2026-12-11,Três Pontas,MG,Sul de Minas,arábica,1582.01,cafe-arabica-tres-pontas-mg
+2026-12-11,Tunas do Paraná,PR,Região Metropolitana de Curitiba,arábica,1518.43,cafe-arabica-tunas-do-parana-pr
+2026-12-11,Umuarama,PR,Noroeste do Paraná,arábica,1298.48,cafe-arabica-umuarama-pr
+2026-12-11,Unaí,MG,Noroeste de Minas,arábica,1624.44,cafe-arabica-unai-mg
+2026-12-11,Varginha,MG,Sul de Minas,arábica,1730.0,cafe-arabica-varginha-mg
+2026-12-11,Venda Nova do Imigrante,ES,Região Central do ES,arábica,1650.52,cafe-arabica-venda-nova-do-imigrante-es
+2026-12-11,Vitória da Conquista,BA,Planalto da Bahia,arábica,1586.56,cafe-arabica-vitoria-da-conquista-ba
+2026-12-11,Vitória,ES,Região Central do ES,arábica,1083.0,cafe-arabica-vitoria-es
+2026-12-11,Wanderley,BA,Oeste da Bahia,arábica,1564.0,cafe-arabica-wanderley-ba
+2026-12-11,Wenceslau Braz,MG,Sul de Minas,arábica,1630.81,cafe-arabica-wenceslau-braz-mg
+2026-12-11,Bahiaarábica,,,,1530.0,cafe-bahia
+2026-12-11,"Café Conilon-2,16%",,,,809.51,cafe-conilon
+2026-12-11,Águia Branca,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-aguia-branca-es
+2026-12-11,Bahiaconilon,,,,790.0,cafe-conilon-bahia
+2026-12-11,Cacoal,RO,Rondônia,conilon,790.0,cafe-conilon-cacoal-ro
+2026-12-11,Colatina,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-colatina-es
+2026-12-11,Espírito Santo,,Sul da Bahia,conilon,790.0,cafe-conilon-espirito-santo
+2026-12-11,Eunápolis,BA,Sul da Bahia,conilon,800.0,cafe-conilon-eunapolis-ba
+2026-12-11,Governador Lindenberg,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-governador-lindenberg-es
+2026-12-11,Itamaraju,BA,Sul da Bahia,conilon,800.0,cafe-conilon-itamaraju-ba
+2026-12-11,Jaguaré,ES,Norte capixaba,conilon,790.0,cafe-conilon-jaguare-es
+2026-12-11,Linhares,ES,Norte capixaba,conilon,790.0,cafe-conilon-linhares-es
+2026-12-11,Marilândia,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-marilandia-es
+2026-12-11,Nova Venécia,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-nova-venecia-es
+2026-12-11,Pancas,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-pancas-es
+2026-12-11,Pinheiros,ES,Norte capixaba,conilon,790.0,cafe-conilon-pinheiros-es
+2026-12-11,Rio Bananal,ES,Norte capixaba,conilon,790.0,cafe-conilon-rio-bananal-es
+2026-12-11,Rolim de Moura,RO,Rondônia,conilon,790.0,cafe-conilon-rolim-de-moura-ro
+2026-12-11,São Gabriel da Palha,ES,Noroeste capixaba,conilon,785.0,cafe-conilon-sao-gabriel-da-palha-es
+2026-12-11,São Mateus,ES,Norte capixaba,conilon,790.0,cafe-conilon-sao-mateus-es
+2026-12-11,São Miguel do Guaporé,RO,Rondônia,conilon,790.0,cafe-conilon-sao-miguel-do-guapore-ro
+2026-12-11,Sooretama,ES,Norte capixaba,conilon,790.0,cafe-conilon-sooretama-es
+2026-12-11,Vila Valério,ES,Noroeste capixaba,conilon,790.0,cafe-conilon-vila-valerio-es
+2026-12-11,Indicador nacionalCepea/Esalq · robusta,,Centro Goiano,,809.51,cafe-robusta
+2026-12-11,Amazonasrobusta,,Centro Goiano,,780.0,cafe-robusta-amazonas
+2026-12-11,Bahiarobusta,,Centro Goiano,,790.0,cafe-robusta-bahia
+2026-12-11,Cacoal/ROrobusta,RO,Centro Goiano,,780.0,cafe-robusta-cacoal-ro
+2026-12-11,Mato Grossorobusta,,Centro Goiano,,780.0,cafe-robusta-mato-grosso
+2026-12-11,Rolim de Moura/ROrobusta,RO,Centro Goiano,,780.0,cafe-robusta-rolim-de-moura-ro
+2026-12-11,Rondônia,,Centro-Oeste do Paraná,robusta,780.0,cafe-robusta-rondonia
+2026-12-11,São Miguel do Guaporé/ROrobusta,RO,Centro Goiano,,780.0,cafe-robusta-sao-miguel-do-guapore-ro
