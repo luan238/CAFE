@@ -42,9 +42,13 @@ def pracas():
         if slug in vistos:
             continue
         vistos.add(slug)
-        em = el.find(".//em") if el.find(".//em") is not None else el.find(".//i")
-        tipo = em.text_content().strip() if em is not None else ""
-        nome = txt[: txt.find(tipo)].strip() if tipo and tipo in txt else txt[: m.start()].strip()
+        partes = slug.split("-")
+        tipo = partes[1] if len(partes) > 1 and partes[1] in ("arabica", "conilon", "robusta") else "arabica"
+        nome = txt[: m.start()].strip()
+        nome = re.sub(r"[+\-−]?\d+,\d+%$", "", nome).strip()
+        nome = re.sub(r"\s*(arábica|conilon|robusta)\s*(·.*)?$", "", nome, flags=re.I).strip()
+        if nome.lower() == "café":
+            nome = "Brasil (indicador nacional)"
         uf = UF_RE.search(slug)
         linhas.append({"data": data, "praca": nome, "uf": uf.group(1).upper() if uf else "",
                        "regiao": regiao or "", "tipo": tipo, "rs_saca": num_br(m.group(1)),
@@ -76,7 +80,7 @@ def bolsas():
                 bolsa, contrato = "Nova York · arábica", partes[0]
             nb = cel[2]
             unidade = "US$/t" if "/t" in nb else "US$/saca" if "/saca" in nb else "c/lb"
-            v = re.search(r"[\d.]+,\d+|\d+", nb.replace("US$", ""))
+            v = re.search(r"\d[\d.]*(?:,\d+)?", nb.replace("US$", ""))
             linhas.append({"data": data, "bolsa": bolsa, "contrato": contrato,
                            "valor_bolsa": num_br(v.group(0)) if v else None, "unidade_bolsa": unidade,
                            "rs_saca": num_br(PRECO_RE.search(cel[1]).group(1)) if PRECO_RE.search(cel[1]) else None,

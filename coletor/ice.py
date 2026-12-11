@@ -43,6 +43,20 @@ def _longo(df, extra):
     return linhas
 
 
+MESES = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july",
+                                     "august", "september", "october", "november", "december"], 1)}
+
+
+def _mes(rotulo):
+    """'2002 2002-05-31 00:00:00' ou '2026 March 31,2026' -> '2002-05' / '2026-03'"""
+    m = re.search(r"(\d{4})-(\d{2})-\d{2}", rotulo)
+    if m:
+        return f"{m.group(1)}-{m.group(2)}"
+    anos = re.findall(r"\b(19\d{2}|20\d{2})\b", rotulo)
+    nome = next((n for n in MESES if n in rotulo.lower()), None)
+    return f"{anos[-1]}-{MESES[nome]:02d}" if anos and nome else None
+
+
 def coletar():
     falhas = []
     # diário: o relatório mais recente dos últimos 10 dias
@@ -63,6 +77,8 @@ def coletar():
         df = pd.read_excel(io.BytesIO(arq), header=None)
         lin = _longo(df, {})
         h = pd.DataFrame(lin).rename(columns={"linha": "mes"})
+        h["mes"] = h["mes"].map(_mes)
+        h = h.dropna(subset=["mes"])
         salvar("T12_ICE_estoque_certificado_cafe_mensal", h, ["mes", "porto"], substituir=True)
     except Exception as e:  # noqa: BLE001
         falhas.append(f"ICE mensal: {e}")
