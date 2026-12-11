@@ -1,8 +1,8 @@
 """Roda todos os coletores. Uso: python -m coletor  (ou python -m coletor cotacoes|safra)"""
 import sys
-from . import noticias_agricolas, cepea, bcb, usda, ibge, conab
+from . import noticias_agricolas, cepea, bcb, usda, ibge, conab, comex, ice, ico
 
-GRUPOS = {"cotacoes": [cepea, bcb], "safra": [conab, usda, ibge],
+GRUPOS = {"cotacoes": [cepea, bcb, ice, ico], "safra": [conab, usda, ibge, comex],
           # o Notícias Agrícolas bloqueia os servidores do GitHub: roda no notebook (runner local)
           "pracas": [noticias_agricolas]}
 
