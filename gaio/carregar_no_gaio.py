@@ -18,6 +18,9 @@ TABELAS = [
     "T13_ICO_precos_indicativos_cafe",
     "T14_COTACAODOCAFE_cotacao_cafe_pracas_cidades",
     "T15_COTACAODOCAFE_cotacao_cafe_bolsas_ny_londres_b3",
+    "T16_USDA_resumo_cafe_paises",
+    "T17_COMEX_resumo_exportacao_cafe_pais_ano",
+    "T18_COMEX_resumo_exportacao_cafe_mensal",
 ]
 
 

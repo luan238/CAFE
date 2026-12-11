@@ -23,6 +23,9 @@ aba *Actions* > *Coleta diária de café* > *Run workflow*.
 | T13_ICO_precos_indicativos_cafe | OIC (ICO) | Preços indicativos diários: composto, suaves colombianos, outros suaves, naturais brasileiros e robustas (US cents/lb) | GitHub |
 | T14_COTACAODOCAFE_cotacao_cafe_pracas_cidades | Cotação do Café | Arábica, conilon e robusta em cerca de 180 cidades e estados (R$/saca). Em muitas cidades o site repete um valor de referência regional | GitHub |
 | T15_COTACAODOCAFE_cotacao_cafe_bolsas_ny_londres_b3 | Cotação do Café | Fechamento de Nova York (¢/lb), Londres (US$/t) e B3 ICF 4/5 (US$/saca) por vencimento, com R$/saca | GitHub |
+| T16_USDA_resumo_cafe_paises | USDA (resumo da T5) | Mundo e 20 maiores países desde 2000: produção (total, arábica, robusta), consumo, exportação, estoque final (mil sacas) | GitHub |
+| T17_COMEX_resumo_exportacao_cafe_pais_ano | Comex (resumo da T10) | Exportação anual por país de destino, todos os cafés somados (sacas de 60 kg e US$ FOB) | GitHub |
+| T18_COMEX_resumo_exportacao_cafe_mensal | Comex (resumo da T10) | Exportação mensal total, verde/torrado e solúvel (sacas e US$ FOB) | GitHub |
 
 Cotações (T1, T2, T3, T8, T9, T11, T13, T14, T15) se acumulam a cada dia; séries oficiais (T4, T5, T7, T12) são regravadas inteiras.
 
