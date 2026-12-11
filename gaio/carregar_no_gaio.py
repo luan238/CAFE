@@ -13,6 +13,12 @@ TABELAS = [
     "T7_IBGE_pam_historico_cafe",
     "T8_BCB_dolar_ptax",
     "T9_CEPEA_indicador_cafe_direto",
+    "T10_COMEX_exportacao_cafe_destino",
+    "T11_ICE_estoque_certificado_cafe_diario",
+    "T12_ICE_estoque_certificado_cafe_mensal",
+    "T13_ICO_precos_indicativos_cafe",
+    "T14_COTACAODOCAFE_cotacao_cafe_pracas_cidades",
+    "T15_COTACAODOCAFE_cotacao_cafe_bolsas_ny_londres_b3",
 ]
 
 
