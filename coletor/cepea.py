@@ -23,7 +23,8 @@ def coletar():
             linhas.append({"data": f"{m.group(3)}-{m.group(2)}-{m.group(1)}", "produto": nomes[n],
                            "valor_rs_saca": num_br(cel[1]),
                            "variacao_dia_pct": num_br(cel[2]) if len(cel) > 2 else None,
-                           "valor_usd_saca": num_br(cel[3]) if len(cel) > 3 else None})
+                           "variacao_mes_pct": num_br(cel[3]) if len(cel) > 4 else None,
+                           "valor_usd_saca": num_br(cel[-1]) if len(cel) > 4 else None})
     if not linhas:
         raise ValueError(f"tabelas do indicador não encontradas ({len(tabelas)} tabelas na página)")
     print(f"  ok CEPEA: {len(linhas)} linhas")
