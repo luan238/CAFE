@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       grupo:
-        description: "cotacoes, safra ou vazio para tudo"
+        description: "cotacoes, safra, pracas ou vazio (cotacoes + safra)"
         required: false
         default: ""
 
@@ -38,3 +38,25 @@ jobs:
           git add dados
           git diff --cached --quiet || git commit -m "dados: coleta $(date -u +%Y-%m-%d)"
           git push
+
+  # Praças, CEPEA e bolsas do Notícias Agrícolas: o site bloqueia os servidores do GitHub (erro 403),
+  # então este job roda no seu notebook (runner self-hosted). Liga com a variável RUNNER_LOCAL=true.
+  pracas:
+    if: vars.RUNNER_LOCAL == 'true'
+    needs: coletar
+    runs-on: self-hosted
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install -r requirements.txt
+      - run: python -m coletor pracas
+      - name: Salvar dados no repositório
+        shell: bash
+        run: |
+          git config user.name "cafe-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet || git commit -m "dados: praças $(date -u +%Y-%m-%d)"
+          git pull --rebase && git push

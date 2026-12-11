@@ -1,12 +1,14 @@
 """Roda todos os coletores. Uso: python -m coletor  (ou python -m coletor cotacoes|safra)"""
 import sys
-from . import noticias_agricolas, bcb, usda, ibge, conab
+from . import noticias_agricolas, cepea, bcb, usda, ibge, conab
 
-GRUPOS = {"cotacoes": [noticias_agricolas, bcb], "safra": [conab, usda, ibge]}
+GRUPOS = {"cotacoes": [cepea, bcb], "safra": [conab, usda, ibge],
+          # o Notícias Agrícolas bloqueia os servidores do GitHub: roda no notebook (runner local)
+          "pracas": [noticias_agricolas]}
 
 
 def main():
-    pedido = sys.argv[1:] or list(GRUPOS)
+    pedido = sys.argv[1:] or ["cotacoes", "safra"]
     falhas = []
     for g in pedido:
         for mod in GRUPOS[g]:

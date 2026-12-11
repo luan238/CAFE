@@ -9,7 +9,7 @@ from .comum import baixar, salvar
 BASE = "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/series-historicas/cafe/"
 PAGINAS = {"arabica": "arabica", "conilon": "conilon", "total": "total-arabica-e-conilon",
            "parque_cafeeiro": "cafe-total-parque-cafeeiro"}
-RE_ANO = re.compile(r"^\s*(19|20)\d{2}(/\d{2,4})?\s*$")
+RE_ANO = re.compile(r"^\s*((?:19|20)\d{2})")
 
 
 def _link_xls(slug):
@@ -20,22 +20,28 @@ def _link_xls(slug):
     raise ValueError("link da planilha não encontrado")
 
 
+def _ano(v):
+    if isinstance(v, float) and not pd.isna(v):
+        v = int(v)
+    m = RE_ANO.match(str(v))
+    return m.group(1) if m else None
+
+
 def _derreter(bruto, tipo, aba):
-    """Acha a linha de cabeçalho (com vários anos/safras) e derrete as colunas de safra."""
+    """Acha a linha de cabeçalho (com vários anos de safra) e derrete as colunas de safra.
+    A aba é a variável (Área em produção, Produtividade, Produção...)."""
     linhas = []
     for i in range(min(len(bruto), 30)):
-        anos = [j for j, v in enumerate(bruto.iloc[i]) if RE_ANO.match(str(v))]
+        anos = {j: _ano(v) for j, v in enumerate(bruto.iloc[i]) if _ano(v)}
         if len(anos) >= 3:
-            # linha acima pode dizer a variável de cada bloco (ÁREA, PRODUTIVIDADE, PRODUÇÃO)
-            acima = bruto.iloc[i - 1].ffill() if i > 0 else pd.Series([None] * bruto.shape[1])
+            unidade = next((str(v).strip() for v in bruto.iloc[:i, 0] if str(v).strip().lower().startswith("em ")), None)
             for _, lin in bruto.iloc[i + 1:].iterrows():
                 local = str(lin.iloc[0]).strip()
-                if not local or local == "nan" or local.lower().startswith(("fonte", "nota", "obs")):
+                if not local or local == "nan" or local.lower().startswith(("fonte", "nota", "obs", "(")):
                     continue
-                for j in anos:
-                    linhas.append({"tipo_cafe": tipo, "aba": aba,
-                                   "variavel": None if pd.isna(acima.iloc[j]) else str(acima.iloc[j]).strip(),
-                                   "local": local, "safra": str(bruto.iloc[i, j]).strip(),
+                for j, ano in anos.items():
+                    linhas.append({"tipo_cafe": tipo, "variavel": aba.strip(), "unidade": unidade,
+                                   "local": local, "safra": ano, "estimativa": "¹" in str(bruto.iloc[i, j]),
                                    "valor": pd.to_numeric(lin.iloc[j], errors="coerce")})
             break
     return linhas
@@ -51,13 +57,11 @@ def coletar():
             for aba, bruto in abas.items():
                 tudo += _derreter(bruto, tipo, aba)
             print(f"  ok Conab {tipo}: {len(tudo) - n0} linhas, abas {list(abas)}")
-            if len(tudo) == n0:
-                print(bruto.head(12).to_string()[:3000])
         except Exception as e:  # noqa: BLE001
             falhas.append(f"Conab {tipo}: {e}")
             print(f"  FALHA Conab {tipo}: {e}")
     if tudo:
         df = pd.DataFrame(tudo).dropna(subset=["valor"])
         salvar("T4_CONAB_safra_cafe_area_producao_produtividade", df,
-               ["tipo_cafe", "aba", "variavel", "local", "safra"], substituir=True)
+               ["tipo_cafe", "variavel", "local", "safra"], substituir=True)
     return falhas
