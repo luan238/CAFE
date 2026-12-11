@@ -1,12 +1,11 @@
-"""Exemplo para o Gaio: lê as tabelas do robô direto do GitHub (arquivos CSV em dados/).
-Cada CSV já tem o nome da tabela no padrão T + número + fonte + conteúdo."""
+# Gaio DataOS - carga do robô de café (github.com/luan238/cafe)
+# Recria as tabelas a cada execução, sem deixar o painel vazio.
+# Rode dentro do Gaio (o objeto `bucket` vem do próprio Gaio).
+# T1 a T3 (Notícias Agrícolas) só existem se o runner do notebook estiver ligado; ver README.
 import pandas as pd
 
-RAW = "https://raw.githubusercontent.com/luan238/cafe/main/dados/{}.csv"
+BASE = "https://raw.githubusercontent.com/luan238/cafe/main/dados/{}.csv"
 TABELAS = [
-    "T1_NA_cotacao_cafe_fisico_pracas",
-    "T2_CEPEA_indicador_cafe_arabica_conilon",
-    "T3_ICE_B3_cotacao_cafe_futuros",
     "T4_CONAB_safra_cafe_area_producao_produtividade",
     "T5_USDA_psd_cafe_oferta_demanda_paises",
     "T6_IBGE_lspa_previsao_safra_cafe",
@@ -22,13 +21,27 @@ TABELAS = [
 ]
 
 
-def carregar(nome):
-    return pd.read_csv(RAW.format(nome))
+def baixar(nome):
+    df = pd.read_csv(BASE.format(nome), dtype=str, keep_default_na=False)
+    # o bucket do Gaio só aceita colunas texto
+    return df.astype(str).replace({"nan": "", "None": "", "NaN": ""})
 
 
-if __name__ == "__main__":
-    for t in TABELAS:
-        try:
-            print(t, carregar(t).shape)
-        except Exception as e:  # tabela ainda não gerada
-            print(t, "indisponível:", e)
+def gravar(tabela, df):
+    tmp = f"{tabela}_tmp"
+    bucket.command(f"DROP TABLE IF EXISTS {tmp}")
+    bucket.create_df(tmp, df)
+    bucket.insert_df(tmp, df)
+    bucket.command(f"DROP TABLE IF EXISTS {tabela}")
+    bucket.command(f"RENAME TABLE {tmp} TO {tabela}")
+
+
+for t in TABELAS:
+    try:
+        df = baixar(t)
+        gravar(t, df)
+        print(f"Sucesso: {t} ({len(df)} linhas)")
+    except Exception as e:
+        print(f"ERRO em {t}: {e}")
+
+print("Fim da carga do café.")

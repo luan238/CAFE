@@ -37,3 +37,10 @@ O Notícias Agrícolas recusa os servidores do GitHub (erro 403), então essa pa
 2. *Settings* > *Secrets and variables* > *Actions* > aba *Variables*: crie `RUNNER_LOCAL` = `true`.
 
 Teste local: `pip install -r requirements.txt` e `python -m coletor pracas`.
+
+## Carregar no Gaio
+
+Cole o conteúdo de `gaio/carregar_no_gaio.py` num script Python do Gaio DataOS e rode (ou agende para
+depois das 18h30). Ele baixa cada CSV, grava as colunas como texto numa tabela `_tmp` e troca pela
+tabela final, assim o painel nunca fica vazio. Confira se o número de linhas bate com o log; se der o
+dobro, tire a linha do `insert_df`.
