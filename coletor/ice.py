@@ -24,14 +24,18 @@ def _longo(df, extra):
     if i is None:
         print(df.head(15).to_string()[:2500])
         raise ValueError("cabeçalho de portos não encontrado")
-    cab = {j: str(v).strip() for j, v in enumerate(df.iloc[i]) if not pd.isna(v)}
+    cab = {j: " ".join(str(v).split()) for j, v in enumerate(df.iloc[i]) if not pd.isna(v)}
+    primeiro = min(j for j, v in cab.items() if v.upper() in PORTOS or v.upper() == "TOTAL")
+    corpo = df.iloc[i + 1:].copy()
+    corpo.iloc[:, 0] = corpo.iloc[:, 0].ffill()  # ano/origem mesclados
     linhas = []
-    for _, lin in df.iloc[i + 1:].iterrows():
-        rotulo = lin.iloc[0]
-        if pd.isna(rotulo) or str(rotulo).strip() == "":
+    for _, lin in corpo.iterrows():
+        partes = [str(lin.iloc[k]).strip() for k in range(primeiro) if not pd.isna(lin.iloc[k])]
+        rotulo = " ".join(p[:-2] if p.endswith(".0") else p for p in partes)
+        if not rotulo:
             continue
         for j, porto in cab.items():
-            if j == 0:
+            if j < primeiro:
                 continue
             v = pd.to_numeric(lin.iloc[j], errors="coerce")
             if not pd.isna(v):
