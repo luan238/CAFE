@@ -57,20 +57,28 @@ def _mes(rotulo):
     return f"{anos[-1]}-{MESES[nome]:02d}" if anos and nome else None
 
 
-def coletar():
-    falhas = []
-    # diário: o relatório mais recente dos últimos 10 dias
-    for d in range(10):
+def diario(dias, so_um=False):
+    """Relatório diário de estoque: o mais recente (so_um) ou todos dos últimos N dias."""
+    lin = []
+    for d in range(dias):
         dia = date.today() - timedelta(days=d)
+        if dia.weekday() >= 5:
+            continue
         try:
             arq = baixar(BASE + f"coffee_cert_stock_{dia:%Y%m%d}.xls", tentativas=1).content
         except Exception:  # noqa: BLE001
             continue
-        df = pd.read_excel(io.BytesIO(arq), header=None)
-        lin = _longo(df, {"data": dia.isoformat()})
+        lin += _longo(pd.read_excel(io.BytesIO(arq), header=None), {"data": dia.isoformat()})
+        if so_um:
+            break
+    if lin:
         salvar("T11_ICE_estoque_certificado_cafe_diario", pd.DataFrame(lin), ["data", "linha", "porto"])
-        break
-    else:
+    return len(lin)
+
+
+def coletar():
+    falhas = []
+    if not diario(10, so_um=True):
         falhas.append("ICE diário: nenhum relatório nos últimos 10 dias")
     try:
         arq = baixar(BASE + "EOM_KC_cert_stox_by_port_nov96-present.xls", timeout=120).content

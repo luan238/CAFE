@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       grupo:
-        description: "cotacoes, safra, pracas ou vazio (cotacoes + safra)"
+        description: "cotacoes, safra, pracas, historico (uma vez) ou vazio (cotacoes + safra)"
         required: false
         default: ""
 

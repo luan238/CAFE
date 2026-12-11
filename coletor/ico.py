@@ -23,10 +23,10 @@ def _pdf(ano, mes):
     return None
 
 
-def coletar():
+def coletar(meses=13):
     linhas, meses_ok = [], 0
     hoje = date.today()
-    for k in range(1, 14):  # últimos 13 meses
+    for k in range(1, meses + 1):  # últimos N meses
         a, m = divmod(hoje.year * 12 + hoje.month - 1 - k, 12)
         m += 1
         arq = _pdf(a, m)
