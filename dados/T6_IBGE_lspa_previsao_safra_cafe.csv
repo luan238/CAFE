@@ -107,6 +107,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 1,Brasil,1006,Hectares,1578763.0,1,Brasil,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 1,Brasil,1006,Hectares,438023.0,1,Brasil,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 1,Brasil,1006,Hectares,,1,Brasil,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+1,Brasil,1006,Hectares,1579997.0,1,Brasil,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+1,Brasil,1006,Hectares,437987.0,1,Brasil,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+1,Brasil,1006,Hectares,,1,Brasil,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 1,Brasil,1006,Hectares,1507095.0,1,Brasil,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 1,Brasil,1006,Hectares,409876.0,1,Brasil,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 1,Brasil,1006,Hectares,,1,Brasil,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -215,6 +218,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 1,Brasil,1006,Hectares,1574265.0,1,Brasil,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 1,Brasil,1006,Hectares,437098.0,1,Brasil,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 1,Brasil,1006,Hectares,,1,Brasil,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+1,Brasil,1006,Hectares,1575999.0,1,Brasil,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+1,Brasil,1006,Hectares,437062.0,1,Brasil,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+1,Brasil,1006,Hectares,,1,Brasil,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 1,Brasil,1017,Toneladas,2334436.0,1,Brasil,35,Produção,202311,novembro 2023,39454,9 Café arábica
 1,Brasil,1017,Toneladas,1044070.0,1,Brasil,35,Produção,202311,novembro 2023,39455,10 Café canephora
 1,Brasil,1017,Toneladas,,1,Brasil,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -323,6 +329,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 1,Brasil,1017,Toneladas,2827799.0,1,Brasil,35,Produção,202610,outubro 2026,39454,9 Café arábica
 1,Brasil,1017,Toneladas,1319875.0,1,Brasil,35,Produção,202610,outubro 2026,39455,10 Café canephora
 1,Brasil,1017,Toneladas,,1,Brasil,35,Produção,202610,outubro 2026,40527,9/10 Café total
+1,Brasil,1017,Toneladas,2828722.0,1,Brasil,35,Produção,202611,novembro 2026,39454,9 Café arábica
+1,Brasil,1017,Toneladas,1319851.0,1,Brasil,35,Produção,202611,novembro 2026,39455,10 Café canephora
+1,Brasil,1017,Toneladas,,1,Brasil,35,Produção,202611,novembro 2026,40527,9/10 Café total
 1,Brasil,33,Quilogramas por Hectare,1549.0,1,Brasil,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 1,Brasil,33,Quilogramas por Hectare,2547.0,1,Brasil,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 1,Brasil,33,Quilogramas por Hectare,,1,Brasil,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -431,6 +440,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 1,Brasil,33,Quilogramas por Hectare,1796.0,1,Brasil,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 1,Brasil,33,Quilogramas por Hectare,3020.0,1,Brasil,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 1,Brasil,33,Quilogramas por Hectare,,1,Brasil,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+1,Brasil,33,Quilogramas por Hectare,1795.0,1,Brasil,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+1,Brasil,33,Quilogramas por Hectare,3020.0,1,Brasil,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+1,Brasil,33,Quilogramas por Hectare,,1,Brasil,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,61937.0,11,Rondônia,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -539,6 +551,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,48168.0,11,Rondônia,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,11,Rondônia,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,48168.0,11,Rondônia,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,11,Rondônia,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,61882.0,11,Rondônia,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -647,6 +662,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,48033.0,11,Rondônia,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,11,Rondônia,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,11,Rondônia,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,48033.0,11,Rondônia,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,11,Rondônia,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,12,Acre,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,1049.0,12,Acre,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,12,Acre,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -755,6 +773,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,12,Acre,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,2033.0,12,Acre,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,12,Acre,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,12,Acre,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,2033.0,12,Acre,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,12,Acre,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,12,Acre,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,1049.0,12,Acre,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,12,Acre,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -863,6 +884,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,12,Acre,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,2023.0,12,Acre,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,12,Acre,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,12,Acre,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,2023.0,12,Acre,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,12,Acre,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,600.0,13,Amazonas,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -971,6 +995,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,1668.0,13,Amazonas,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,13,Amazonas,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,1668.0,13,Amazonas,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,13,Amazonas,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,600.0,13,Amazonas,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -1079,6 +1106,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,1058.0,13,Amazonas,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,13,Amazonas,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,13,Amazonas,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,1058.0,13,Amazonas,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,13,Amazonas,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -1187,6 +1217,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,14,Roraima,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -1295,6 +1328,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,14,Roraima,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,15,Pará,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,213.0,15,Pará,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,15,Pará,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -1403,6 +1439,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,15,Pará,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,237.0,15,Pará,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,15,Pará,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,15,Pará,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,201.0,15,Pará,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,15,Pará,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,15,Pará,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,213.0,15,Pará,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,15,Pará,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -1511,6 +1550,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,15,Pará,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,232.0,15,Pará,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,15,Pará,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,15,Pará,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,196.0,15,Pará,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,15,Pará,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -1619,6 +1661,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,16,Amapá,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -1727,6 +1772,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,16,Amapá,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -1835,6 +1883,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,17,Tocantins,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -1943,6 +1994,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,17,Tocantins,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -2051,6 +2105,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,21,Maranhão,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -2159,6 +2216,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,21,Maranhão,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -2267,6 +2327,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,22,Piauí,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -2375,6 +2438,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,22,Piauí,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,1274.0,23,Ceará,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,28.0,23,Ceará,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,23,Ceará,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -2483,6 +2549,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,1295.0,23,Ceará,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,28.0,23,Ceará,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,23,Ceará,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,1295.0,23,Ceará,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,28.0,23,Ceará,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,23,Ceará,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,1274.0,23,Ceará,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,28.0,23,Ceará,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,23,Ceará,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -2591,6 +2660,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,1295.0,23,Ceará,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,28.0,23,Ceará,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,23,Ceará,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,1295.0,23,Ceará,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,28.0,23,Ceará,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,23,Ceará,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -2699,6 +2771,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -2807,6 +2882,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,24,Rio Grande do Norte,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -2915,6 +2993,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,25,Paraíba,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -3023,6 +3104,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,25,Paraíba,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,983.0,26,Pernambuco,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -3131,6 +3215,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,973.0,26,Pernambuco,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,973.0,26,Pernambuco,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,26,Pernambuco,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,26,Pernambuco,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,983.0,26,Pernambuco,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -3239,6 +3326,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,973.0,26,Pernambuco,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,26,Pernambuco,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,973.0,26,Pernambuco,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,26,Pernambuco,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,26,Pernambuco,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -3347,6 +3437,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,27,Alagoas,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -3455,6 +3548,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,27,Alagoas,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -3563,6 +3659,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,28,Sergipe,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -3671,6 +3770,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,28,Sergipe,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,78000.0,29,Bahia,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,48000.0,29,Bahia,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,29,Bahia,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -3779,6 +3881,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,70000.0,29,Bahia,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,48600.0,29,Bahia,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,29,Bahia,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,70000.0,29,Bahia,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,48600.0,29,Bahia,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,29,Bahia,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,78000.0,29,Bahia,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,48000.0,29,Bahia,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,29,Bahia,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -3887,6 +3992,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,70000.0,29,Bahia,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,48600.0,29,Bahia,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,29,Bahia,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,70000.0,29,Bahia,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,48600.0,29,Bahia,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,29,Bahia,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,1061715.0,31,Minas Gerais,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,9078.0,31,Minas Gerais,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,31,Minas Gerais,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -3995,6 +4103,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,1139407.0,31,Minas Gerais,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,12850.0,31,Minas Gerais,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,31,Minas Gerais,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,1139407.0,31,Minas Gerais,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,12850.0,31,Minas Gerais,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,31,Minas Gerais,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,1061715.0,31,Minas Gerais,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,9078.0,31,Minas Gerais,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,31,Minas Gerais,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -4103,6 +4214,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,1139407.0,31,Minas Gerais,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,12850.0,31,Minas Gerais,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,31,Minas Gerais,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,1139407.0,31,Minas Gerais,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,12850.0,31,Minas Gerais,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,31,Minas Gerais,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,136853.0,32,Espírito Santo,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,276859.0,32,Espírito Santo,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,32,Espírito Santo,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -4211,6 +4325,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,132412.0,32,Espírito Santo,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,315339.0,32,Espírito Santo,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,32,Espírito Santo,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,132412.0,32,Espírito Santo,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,315339.0,32,Espírito Santo,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,32,Espírito Santo,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,136853.0,32,Espírito Santo,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,276824.0,32,Espírito Santo,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,32,Espírito Santo,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -4319,6 +4436,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,132412.0,32,Espírito Santo,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,315174.0,32,Espírito Santo,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,32,Espírito Santo,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,132412.0,32,Espírito Santo,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,315174.0,32,Espírito Santo,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,32,Espírito Santo,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,11816.0,33,Rio de Janeiro,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -4427,6 +4547,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,13275.0,33,Rio de Janeiro,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,12775.0,33,Rio de Janeiro,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,10949.0,33,Rio de Janeiro,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -4535,6 +4658,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,12526.0,33,Rio de Janeiro,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,12526.0,33,Rio de Janeiro,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,33,Rio de Janeiro,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,186757.0,35,São Paulo,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,81.0,35,São Paulo,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,35,São Paulo,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -4643,6 +4769,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,188243.0,35,São Paulo,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,106.0,35,São Paulo,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,35,São Paulo,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,188243.0,35,São Paulo,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,106.0,35,São Paulo,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,35,São Paulo,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,184590.0,35,São Paulo,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,80.0,35,São Paulo,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,35,São Paulo,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -4751,6 +4880,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,184500.0,35,São Paulo,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,106.0,35,São Paulo,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,35,São Paulo,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,184500.0,35,São Paulo,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,106.0,35,São Paulo,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,35,São Paulo,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,25800.0,41,Paraná,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,41,Paraná,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,41,Paraná,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -4859,6 +4991,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,25100.0,41,Paraná,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,41,Paraná,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,41,Paraná,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,25100.0,41,Paraná,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,41,Paraná,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,41,Paraná,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,25800.0,41,Paraná,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,41,Paraná,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,41,Paraná,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -4967,6 +5102,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,25100.0,41,Paraná,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,41,Paraná,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,41,Paraná,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,25100.0,41,Paraná,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,41,Paraná,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,41,Paraná,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -5075,6 +5213,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -5183,6 +5324,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,42,Santa Catarina,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -5291,6 +5435,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -5399,6 +5546,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,43,Rio Grande do Sul,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,170.0,50,Mato Grosso do Sul,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -5507,6 +5657,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,154.0,50,Mato Grosso do Sul,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,154.0,50,Mato Grosso do Sul,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,170.0,50,Mato Grosso do Sul,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -5615,6 +5768,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,154.0,50,Mato Grosso do Sul,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,154.0,50,Mato Grosso do Sul,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,50,Mato Grosso do Sul,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,21.0,51,Mato Grosso,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,12302.0,51,Mato Grosso,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,51,Mato Grosso,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -5723,6 +5879,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,28.0,51,Mato Grosso,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,8994.0,51,Mato Grosso,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,51,Mato Grosso,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,28.0,51,Mato Grosso,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,8994.0,51,Mato Grosso,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,51,Mato Grosso,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,21.0,51,Mato Grosso,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,12122.0,51,Mato Grosso,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,51,Mato Grosso,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -5831,6 +5990,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,22.0,51,Mato Grosso,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,8994.0,51,Mato Grosso,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,51,Mato Grosso,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,22.0,51,Mato Grosso,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,8994.0,51,Mato Grosso,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,51,Mato Grosso,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,6330.0,52,Goiás,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,52,Goiás,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,52,Goiás,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -5939,6 +6101,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,7444.0,52,Goiás,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,52,Goiás,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,52,Goiás,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,9178.0,52,Goiás,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,52,Goiás,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,52,Goiás,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,6330.0,52,Goiás,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,52,Goiás,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,52,Goiás,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -6047,6 +6212,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,7444.0,52,Goiás,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,52,Goiás,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,52,Goiás,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,9178.0,52,Goiás,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,52,Goiás,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,52,Goiás,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,410.0,53,Distrito Federal,109,Área plantada,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,109,Área plantada,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,109,Área plantada,202311,novembro 2023,40527,9/10 Café total
@@ -6155,6 +6323,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,432.0,53,Distrito Federal,109,Área plantada,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,109,Área plantada,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,109,Área plantada,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,432.0,53,Distrito Federal,109,Área plantada,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,109,Área plantada,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,109,Área plantada,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1006,Hectares,410.0,53,Distrito Federal,216,Área colhida,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,216,Área colhida,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,216,Área colhida,202311,novembro 2023,40527,9/10 Café total
@@ -6263,6 +6434,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1006,Hectares,432.0,53,Distrito Federal,216,Área colhida,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,216,Área colhida,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,216,Área colhida,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1006,Hectares,432.0,53,Distrito Federal,216,Área colhida,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,216,Área colhida,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1006,Hectares,,53,Distrito Federal,216,Área colhida,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,11,Rondônia,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,226050.0,11,Rondônia,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,11,Rondônia,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -6371,6 +6545,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,11,Rondônia,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,178155.0,11,Rondônia,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,11,Rondônia,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,11,Rondônia,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,178155.0,11,Rondônia,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,11,Rondônia,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,12,Acre,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,2990.0,12,Acre,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,12,Acre,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -6479,6 +6656,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,12,Acre,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,8125.0,12,Acre,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,12,Acre,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,12,Acre,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,8125.0,12,Acre,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,12,Acre,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,13,Amazonas,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,780.0,13,Amazonas,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,13,Amazonas,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -6587,6 +6767,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,13,Amazonas,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,1613.0,13,Amazonas,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,13,Amazonas,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,13,Amazonas,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,1613.0,13,Amazonas,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,13,Amazonas,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -6695,6 +6878,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,14,Roraima,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,15,Pará,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,188.0,15,Pará,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,15,Pará,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -6803,6 +6989,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,15,Pará,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,172.0,15,Pará,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,15,Pará,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,15,Pará,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,148.0,15,Pará,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,15,Pará,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -6911,6 +7100,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,16,Amapá,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7019,6 +7211,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,17,Tocantins,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7127,6 +7322,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,21,Maranhão,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7235,6 +7433,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,22,Piauí,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,480.0,23,Ceará,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,13.0,23,Ceará,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,23,Ceará,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7343,6 +7544,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,519.0,23,Ceará,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,15.0,23,Ceará,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,23,Ceará,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,519.0,23,Ceará,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,15.0,23,Ceará,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,23,Ceará,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7451,6 +7655,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,24,Rio Grande do Norte,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7559,6 +7766,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,25,Paraíba,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,265.0,26,Pernambuco,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,26,Pernambuco,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,26,Pernambuco,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7667,6 +7877,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,405.0,26,Pernambuco,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,26,Pernambuco,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,26,Pernambuco,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,405.0,26,Pernambuco,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,26,Pernambuco,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,26,Pernambuco,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7775,6 +7988,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,27,Alagoas,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7883,6 +8099,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,28,Sergipe,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,100680.0,29,Bahia,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,145920.0,29,Bahia,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,29,Bahia,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -7991,6 +8210,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,84000.0,29,Bahia,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,186624.0,29,Bahia,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,29,Bahia,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,84000.0,29,Bahia,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,186624.0,29,Bahia,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,29,Bahia,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,1682591.0,31,Minas Gerais,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,21328.0,31,Minas Gerais,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,31,Minas Gerais,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8099,6 +8321,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,2088962.0,31,Minas Gerais,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,40161.0,31,Minas Gerais,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,31,Minas Gerais,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,2088962.0,31,Minas Gerais,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,40161.0,31,Minas Gerais,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,31,Minas Gerais,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,169399.0,32,Espírito Santo,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,635116.0,32,Espírito Santo,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,32,Espírito Santo,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8207,6 +8432,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,228900.0,32,Espírito Santo,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,885849.0,32,Espírito Santo,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,32,Espírito Santo,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,228900.0,32,Espírito Santo,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,885849.0,32,Espírito Santo,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,32,Espírito Santo,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,20209.0,33,Rio de Janeiro,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,33,Rio de Janeiro,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,33,Rio de Janeiro,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8315,6 +8543,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,24379.0,33,Rio de Janeiro,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,33,Rio de Janeiro,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,33,Rio de Janeiro,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,25499.0,33,Rio de Janeiro,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,33,Rio de Janeiro,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,33,Rio de Janeiro,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,300794.0,35,São Paulo,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,125.0,35,São Paulo,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,35,São Paulo,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8423,6 +8654,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,334500.0,35,São Paulo,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,175.0,35,São Paulo,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,35,São Paulo,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,334500.0,35,São Paulo,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,175.0,35,São Paulo,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,35,São Paulo,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,43300.0,41,Paraná,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,41,Paraná,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,41,Paraná,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8531,6 +8765,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,44600.0,41,Paraná,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,41,Paraná,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,41,Paraná,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,44400.0,41,Paraná,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,41,Paraná,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,41,Paraná,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8639,6 +8876,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,42,Santa Catarina,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8747,6 +8987,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,43,Rio Grande do Sul,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,176.0,50,Mato Grosso do Sul,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,50,Mato Grosso do Sul,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,50,Mato Grosso do Sul,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8855,6 +9098,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,180.0,50,Mato Grosso do Sul,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,50,Mato Grosso do Sul,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,50,Mato Grosso do Sul,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,180.0,50,Mato Grosso do Sul,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,50,Mato Grosso do Sul,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,50,Mato Grosso do Sul,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,38.0,51,Mato Grosso,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,11560.0,51,Mato Grosso,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,51,Mato Grosso,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -8963,6 +9209,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,33.0,51,Mato Grosso,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,18986.0,51,Mato Grosso,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,51,Mato Grosso,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,33.0,51,Mato Grosso,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,18986.0,51,Mato Grosso,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,51,Mato Grosso,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,15570.0,52,Goiás,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,52,Goiás,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,52,Goiás,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -9071,6 +9320,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,20420.0,52,Goiás,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,52,Goiás,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,52,Goiás,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,20423.0,52,Goiás,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,52,Goiás,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,52,Goiás,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,1017,Toneladas,934.0,53,Distrito Federal,35,Produção,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,53,Distrito Federal,35,Produção,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,53,Distrito Federal,35,Produção,202311,novembro 2023,40527,9/10 Café total
@@ -9179,6 +9431,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,1017,Toneladas,901.0,53,Distrito Federal,35,Produção,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,1017,Toneladas,,53,Distrito Federal,35,Produção,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,1017,Toneladas,,53,Distrito Federal,35,Produção,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,1017,Toneladas,901.0,53,Distrito Federal,35,Produção,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,1017,Toneladas,,53,Distrito Federal,35,Produção,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,1017,Toneladas,,53,Distrito Federal,35,Produção,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,11,Rondônia,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,3653.0,11,Rondônia,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,11,Rondônia,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9287,6 +9542,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,11,Rondônia,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,3709.0,11,Rondônia,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,11,Rondônia,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,11,Rondônia,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,3709.0,11,Rondônia,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,11,Rondônia,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,12,Acre,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,2850.0,12,Acre,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,12,Acre,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9395,6 +9653,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,12,Acre,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,4016.0,12,Acre,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,12,Acre,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,12,Acre,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,4016.0,12,Acre,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,12,Acre,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,13,Amazonas,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,1300.0,13,Amazonas,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,13,Amazonas,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9503,6 +9764,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,13,Amazonas,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,1525.0,13,Amazonas,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,13,Amazonas,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,13,Amazonas,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,1525.0,13,Amazonas,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,13,Amazonas,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9611,6 +9875,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,14,Roraima,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,15,Pará,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,883.0,15,Pará,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,15,Pará,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9719,6 +9986,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,15,Pará,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,741.0,15,Pará,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,15,Pará,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,15,Pará,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,755.0,15,Pará,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,15,Pará,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9827,6 +10097,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,16,Amapá,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -9935,6 +10208,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,17,Tocantins,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10043,6 +10319,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,21,Maranhão,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10151,6 +10430,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,22,Piauí,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,377.0,23,Ceará,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,464.0,23,Ceará,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,23,Ceará,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10259,6 +10541,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,401.0,23,Ceará,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,536.0,23,Ceará,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,23,Ceará,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,401.0,23,Ceará,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,536.0,23,Ceará,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,23,Ceará,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10367,6 +10652,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,24,Rio Grande do Norte,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10475,6 +10763,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,25,Paraíba,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,270.0,26,Pernambuco,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,26,Pernambuco,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,26,Pernambuco,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10583,6 +10874,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,416.0,26,Pernambuco,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,26,Pernambuco,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,26,Pernambuco,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,416.0,26,Pernambuco,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,26,Pernambuco,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,26,Pernambuco,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10691,6 +10985,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,27,Alagoas,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10799,6 +11096,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,28,Sergipe,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1291.0,29,Bahia,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,3040.0,29,Bahia,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,29,Bahia,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -10907,6 +11207,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1200.0,29,Bahia,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,3840.0,29,Bahia,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,29,Bahia,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1200.0,29,Bahia,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,3840.0,29,Bahia,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,29,Bahia,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1585.0,31,Minas Gerais,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,2349.0,31,Minas Gerais,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,31,Minas Gerais,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11015,6 +11318,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1833.0,31,Minas Gerais,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,3125.0,31,Minas Gerais,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,31,Minas Gerais,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1833.0,31,Minas Gerais,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,3125.0,31,Minas Gerais,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,31,Minas Gerais,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1238.0,32,Espírito Santo,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,2294.0,32,Espírito Santo,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,32,Espírito Santo,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11123,6 +11429,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1729.0,32,Espírito Santo,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,2811.0,32,Espírito Santo,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,32,Espírito Santo,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1729.0,32,Espírito Santo,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,2811.0,32,Espírito Santo,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,32,Espírito Santo,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1846.0,33,Rio de Janeiro,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,33,Rio de Janeiro,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,33,Rio de Janeiro,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11231,6 +11540,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1946.0,33,Rio de Janeiro,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,33,Rio de Janeiro,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,33,Rio de Janeiro,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,2036.0,33,Rio de Janeiro,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,33,Rio de Janeiro,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,33,Rio de Janeiro,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1630.0,35,São Paulo,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,1563.0,35,São Paulo,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,35,São Paulo,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11339,6 +11651,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1813.0,35,São Paulo,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,1651.0,35,São Paulo,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,35,São Paulo,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1813.0,35,São Paulo,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,1651.0,35,São Paulo,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,35,São Paulo,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1678.0,41,Paraná,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,41,Paraná,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,41,Paraná,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11447,6 +11762,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1777.0,41,Paraná,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,41,Paraná,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,41,Paraná,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1769.0,41,Paraná,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,41,Paraná,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,41,Paraná,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11555,6 +11873,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,42,Santa Catarina,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11663,6 +11984,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,43,Rio Grande do Sul,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1035.0,50,Mato Grosso do Sul,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,50,Mato Grosso do Sul,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,50,Mato Grosso do Sul,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11771,6 +12095,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1169.0,50,Mato Grosso do Sul,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,50,Mato Grosso do Sul,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,50,Mato Grosso do Sul,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1169.0,50,Mato Grosso do Sul,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,50,Mato Grosso do Sul,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,50,Mato Grosso do Sul,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,1810.0,51,Mato Grosso,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,954.0,51,Mato Grosso,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,51,Mato Grosso,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11879,6 +12206,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,1500.0,51,Mato Grosso,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,2111.0,51,Mato Grosso,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,51,Mato Grosso,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,1500.0,51,Mato Grosso,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,2111.0,51,Mato Grosso,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,51,Mato Grosso,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,2460.0,52,Goiás,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,52,Goiás,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,52,Goiás,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -11987,6 +12317,9 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,2743.0,52,Goiás,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,52,Goiás,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,52,Goiás,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,2225.0,52,Goiás,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,52,Goiás,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,52,Goiás,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
 3,Unidade da Federação,33,Quilogramas por Hectare,2278.0,53,Distrito Federal,36,Rendimento médio,202311,novembro 2023,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,53,Distrito Federal,36,Rendimento médio,202311,novembro 2023,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,53,Distrito Federal,36,Rendimento médio,202311,novembro 2023,40527,9/10 Café total
@@ -12095,3 +12428,6 @@ Nível Territorial (Código),Nível Territorial,Unidade de Medida (Código),Unid
 3,Unidade da Federação,33,Quilogramas por Hectare,2086.0,53,Distrito Federal,36,Rendimento médio,202610,outubro 2026,39454,9 Café arábica
 3,Unidade da Federação,33,Quilogramas por Hectare,,53,Distrito Federal,36,Rendimento médio,202610,outubro 2026,39455,10 Café canephora
 3,Unidade da Federação,33,Quilogramas por Hectare,,53,Distrito Federal,36,Rendimento médio,202610,outubro 2026,40527,9/10 Café total
+3,Unidade da Federação,33,Quilogramas por Hectare,2086.0,53,Distrito Federal,36,Rendimento médio,202611,novembro 2026,39454,9 Café arábica
+3,Unidade da Federação,33,Quilogramas por Hectare,,53,Distrito Federal,36,Rendimento médio,202611,novembro 2026,39455,10 Café canephora
+3,Unidade da Federação,33,Quilogramas por Hectare,,53,Distrito Federal,36,Rendimento médio,202611,novembro 2026,40527,9/10 Café total
