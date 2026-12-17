@@ -2430,11 +2430,11 @@ ano,pais,variavel,mil_sacas
 2020,Mexico,producao_arabica,3000.0
 2020,Mexico,producao_robusta,530.0
 2020,Mundo,consumo,162093.0
-2020,Mundo,estoque_final,37494.0
+2020,Mundo,estoque_final,37509.0
 2020,Mundo,exportacao,144941.0
-2020,Mundo,producao,176594.0
-2020,Mundo,producao_arabica,102155.0
-2020,Mundo,producao_robusta,74439.0
+2020,Mundo,producao,176609.0
+2020,Mundo,producao_arabica,102255.0
+2020,Mundo,producao_robusta,74354.0
 2020,Peru,consumo,222.0
 2020,Peru,estoque_final,85.0
 2020,Peru,exportacao,3326.0
@@ -2556,11 +2556,11 @@ ano,pais,variavel,mil_sacas
 2021,Mexico,producao_arabica,3200.0
 2021,Mexico,producao_robusta,540.0
 2021,Mundo,consumo,167876.0
-2021,Mundo,estoque_final,31940.0
-2021,Mundo,exportacao,143583.0
-2021,Mundo,producao,165044.0
-2021,Mundo,producao_arabica,87089.0
-2021,Mundo,producao_robusta,77955.0
+2021,Mundo,estoque_final,31980.0
+2021,Mundo,exportacao,143783.0
+2021,Mundo,producao,165269.0
+2021,Mundo,producao_arabica,87209.0
+2021,Mundo,producao_robusta,78060.0
 2021,Peru,consumo,245.0
 2021,Peru,estoque_final,95.0
 2021,Peru,exportacao,4065.0
@@ -2681,12 +2681,12 @@ ano,pais,variavel,mil_sacas
 2022,Mexico,producao,3545.0
 2022,Mexico,producao_arabica,3000.0
 2022,Mexico,producao_robusta,545.0
-2022,Mundo,consumo,168754.0
-2022,Mundo,estoque_final,26934.0
-2022,Mundo,exportacao,134699.0
-2022,Mundo,producao,164529.0
-2022,Mundo,producao_arabica,87908.0
-2022,Mundo,producao_robusta,76621.0
+2022,Mundo,consumo,168744.0
+2022,Mundo,estoque_final,26949.0
+2022,Mundo,exportacao,135034.0
+2022,Mundo,producao,164829.0
+2022,Mundo,producao_arabica,88048.0
+2022,Mundo,producao_robusta,76781.0
 2022,Peru,consumo,240.0
 2022,Peru,estoque_final,95.0
 2022,Peru,exportacao,3325.0
@@ -2777,8 +2777,8 @@ ano,pais,variavel,mil_sacas
 2023,Honduras,producao,5050.0
 2023,Honduras,producao_arabica,5050.0
 2023,Honduras,producao_robusta,0.0
-2023,India,consumo,1250.0
-2023,India,estoque_final,242.0
+2023,India,consumo,1000.0
+2023,India,estoque_final,492.0
 2023,India,exportacao,6906.0
 2023,India,producao,6560.0
 2023,India,producao_arabica,1480.0
@@ -2807,12 +2807,12 @@ ano,pais,variavel,mil_sacas
 2023,Mexico,producao,3856.0
 2023,Mexico,producao_arabica,3356.0
 2023,Mexico,producao_robusta,500.0
-2023,Mundo,consumo,163944.0
-2023,Mundo,estoque_final,23121.0
-2023,Mundo,exportacao,143474.0
-2023,Mundo,producao,169335.0
-2023,Mundo,producao_arabica,97160.0
-2023,Mundo,producao_robusta,72175.0
+2023,Mundo,consumo,163694.0
+2023,Mundo,estoque_final,23416.0
+2023,Mundo,exportacao,143724.0
+2023,Mundo,producao,169615.0
+2023,Mundo,producao_arabica,97290.0
+2023,Mundo,producao_robusta,72325.0
 2023,Peru,consumo,282.0
 2023,Peru,estoque_final,28.0
 2023,Peru,exportacao,4003.0
@@ -2856,20 +2856,20 @@ ano,pais,variavel,mil_sacas
 2023,Vietnam,producao_arabica,1000.0
 2023,Vietnam,producao_robusta,26550.0
 2024,Brazil,consumo,21970.0
-2024,Brazil,estoque_final,955.0
-2024,Brazil,exportacao,44750.0
+2024,Brazil,estoque_final,456.0
+2024,Brazil,exportacao,45395.0
 2024,Brazil,producao,65500.0
 2024,Brazil,producao_arabica,44500.0
 2024,Brazil,producao_robusta,21000.0
-2024,Canada,consumo,5085.0
+2024,Canada,consumo,5120.0
 2024,Canada,estoque_final,0.0
 2024,Canada,exportacao,0.0
 2024,Canada,producao,0.0
 2024,Canada,producao_arabica,0.0
 2024,Canada,producao_robusta,0.0
-2024,China,consumo,5893.0
-2024,China,estoque_final,400.0
-2024,China,exportacao,1460.0
+2024,China,consumo,6005.0
+2024,China,estoque_final,493.0
+2024,China,exportacao,1255.0
 2024,China,producao,1900.0
 2024,China,producao_arabica,1900.0
 2024,China,producao_robusta,0.0
@@ -2885,8 +2885,8 @@ ano,pais,variavel,mil_sacas
 2024,Ethiopia,producao,11460.0
 2024,Ethiopia,producao_arabica,11460.0
 2024,Ethiopia,producao_robusta,0.0
-2024,European Union,consumo,41236.0
-2024,European Union,estoque_final,8170.0
+2024,European Union,consumo,41237.0
+2024,European Union,estoque_final,8169.0
 2024,European Union,exportacao,5450.0
 2024,European Union,producao,0.0
 2024,European Union,producao_arabica,0.0
@@ -2903,8 +2903,8 @@ ano,pais,variavel,mil_sacas
 2024,Honduras,producao,5200.0
 2024,Honduras,producao_arabica,5200.0
 2024,Honduras,producao_robusta,0.0
-2024,India,consumo,1150.0
-2024,India,estoque_final,323.0
+2024,India,consumo,1050.0
+2024,India,estoque_final,673.0
 2024,India,exportacao,6165.0
 2024,India,producao,6059.0
 2024,India,producao_arabica,1762.0
@@ -2933,12 +2933,12 @@ ano,pais,variavel,mil_sacas
 2024,Mexico,producao,3928.0
 2024,Mexico,producao_arabica,3588.0
 2024,Mexico,producao_robusta,340.0
-2024,Mundo,consumo,171761.0
-2024,Mundo,estoque_final,22010.0
-2024,Mundo,exportacao,147746.0
-2024,Mundo,producao,176816.0
-2024,Mundo,producao_arabica,102276.0
-2024,Mundo,producao_robusta,74540.0
+2024,Mundo,consumo,171809.0
+2024,Mundo,estoque_final,22772.0
+2024,Mundo,exportacao,148699.0
+2024,Mundo,producao,177305.0
+2024,Mundo,producao_arabica,102395.0
+2024,Mundo,producao_robusta,74910.0
 2024,Peru,consumo,292.0
 2024,Peru,estoque_final,23.0
 2024,Peru,exportacao,3908.0
@@ -2969,109 +2969,109 @@ ano,pais,variavel,mil_sacas
 2024,United Kingdom,producao,0.0
 2024,United Kingdom,producao_arabica,0.0
 2024,United Kingdom,producao_robusta,0.0
-2024,United States,consumo,26145.0
+2024,United States,consumo,26135.0
 2024,United States,estoque_final,5700.0
 2024,United States,exportacao,0.0
 2024,United States,producao,50.0
 2024,United States,producao_arabica,50.0
 2024,United States,producao_robusta,0.0
 2024,Vietnam,consumo,4800.0
-2024,Vietnam,estoque_final,1089.0
+2024,Vietnam,estoque_final,1889.0
 2024,Vietnam,exportacao,25200.0
 2024,Vietnam,producao,29000.0
 2024,Vietnam,producao_arabica,1000.0
 2024,Vietnam,producao_robusta,28000.0
 2025,Brazil,consumo,22280.0
-2025,Brazil,estoque_final,3895.0
-2025,Brazil,exportacao,37870.0
+2025,Brazil,estoque_final,2290.0
+2025,Brazil,exportacao,39025.0
 2025,Brazil,producao,63000.0
 2025,Brazil,producao_arabica,38000.0
 2025,Brazil,producao_robusta,25000.0
-2025,Canada,consumo,5050.0
+2025,Canada,consumo,5010.0
 2025,Canada,estoque_final,0.0
 2025,Canada,exportacao,0.0
 2025,Canada,producao,0.0
 2025,Canada,producao_arabica,0.0
 2025,Canada,producao_robusta,0.0
-2025,China,consumo,6420.0
-2025,China,estoque_final,400.0
-2025,China,exportacao,1230.0
+2025,China,consumo,6290.0
+2025,China,estoque_final,408.0
+2025,China,exportacao,1155.0
 2025,China,producao,1900.0
 2025,China,producao_arabica,1900.0
 2025,China,producao_robusta,0.0
 2025,Colombia,consumo,2200.0
-2025,Colombia,estoque_final,866.0
-2025,Colombia,exportacao,12810.0
-2025,Colombia,producao,12500.0
-2025,Colombia,producao_arabica,12500.0
+2025,Colombia,estoque_final,961.0
+2025,Colombia,exportacao,12115.0
+2025,Colombia,producao,12650.0
+2025,Colombia,producao_arabica,12650.0
 2025,Colombia,producao_robusta,0.0
-2025,Ethiopia,consumo,4500.0
-2025,Ethiopia,estoque_final,175.0
-2025,Ethiopia,exportacao,6965.0
+2025,Ethiopia,consumo,4600.0
+2025,Ethiopia,estoque_final,180.0
+2025,Ethiopia,exportacao,6860.0
 2025,Ethiopia,producao,11560.0
 2025,Ethiopia,producao_arabica,11560.0
 2025,Ethiopia,producao_robusta,0.0
-2025,European Union,consumo,41570.0
-2025,European Union,estoque_final,7500.0
-2025,European Union,exportacao,5600.0
+2025,European Union,consumo,41421.0
+2025,European Union,estoque_final,7503.0
+2025,European Union,exportacao,5655.0
 2025,European Union,producao,0.0
 2025,European Union,producao_arabica,0.0
 2025,European Union,producao_robusta,0.0
-2025,Guatemala,consumo,875.0
-2025,Guatemala,estoque_final,11.0
-2025,Guatemala,exportacao,2980.0
-2025,Guatemala,producao,3155.0
-2025,Guatemala,producao_arabica,3025.0
+2025,Guatemala,consumo,615.0
+2025,Guatemala,estoque_final,12.0
+2025,Guatemala,exportacao,3470.0
+2025,Guatemala,producao,3630.0
+2025,Guatemala,producao_arabica,3500.0
 2025,Guatemala,producao_robusta,130.0
 2025,Honduras,consumo,380.0
-2025,Honduras,estoque_final,435.0
-2025,Honduras,exportacao,5030.0
-2025,Honduras,producao,5530.0
-2025,Honduras,producao_arabica,5530.0
+2025,Honduras,estoque_final,105.0
+2025,Honduras,exportacao,5622.0
+2025,Honduras,producao,5800.0
+2025,Honduras,producao_arabica,5800.0
 2025,Honduras,producao_robusta,0.0
-2025,India,consumo,1575.0
-2025,India,estoque_final,485.0
-2025,India,exportacao,6026.0
-2025,India,producao,6430.0
-2025,India,producao_arabica,1730.0
-2025,India,producao_robusta,4700.0
+2025,India,consumo,1100.0
+2025,India,estoque_final,215.0
+2025,India,exportacao,7579.0
+2025,India,producao,6620.0
+2025,India,producao_arabica,1770.0
+2025,India,producao_robusta,4850.0
 2025,Indonesia,consumo,4810.0
-2025,Indonesia,estoque_final,751.0
-2025,Indonesia,exportacao,8842.0
+2025,Indonesia,estoque_final,753.0
+2025,Indonesia,exportacao,8838.0
 2025,Indonesia,producao,12370.0
 2025,Indonesia,producao_arabica,1370.0
 2025,Indonesia,producao_robusta,11000.0
-2025,Japan,consumo,6653.0
-2025,Japan,estoque_final,2200.0
+2025,Japan,consumo,6722.0
+2025,Japan,estoque_final,1976.0
 2025,Japan,exportacao,0.0
 2025,Japan,producao,0.0
 2025,Japan,producao_arabica,0.0
 2025,Japan,producao_robusta,0.0
-2025,"Korea, South",consumo,3200.0
+2025,"Korea, South",consumo,2975.0
 2025,"Korea, South",estoque_final,0.0
 2025,"Korea, South",exportacao,0.0
 2025,"Korea, South",producao,0.0
 2025,"Korea, South",producao_arabica,0.0
 2025,"Korea, South",producao_robusta,0.0
-2025,Mexico,consumo,3160.0
-2025,Mexico,estoque_final,20.0
-2025,Mexico,exportacao,3450.0
+2025,Mexico,consumo,3180.0
+2025,Mexico,estoque_final,55.0
+2025,Mexico,exportacao,3395.0
 2025,Mexico,producao,4080.0
 2025,Mexico,producao_arabica,3580.0
 2025,Mexico,producao_robusta,500.0
-2025,Mundo,consumo,173459.0
-2025,Mundo,estoque_final,24370.0
-2025,Mundo,exportacao,145942.0
-2025,Mundo,producao,178830.0
-2025,Mundo,producao_arabica,94440.0
-2025,Mundo,producao_robusta,84390.0
+2025,Mundo,consumo,171102.0
+2025,Mundo,estoque_final,22326.0
+2025,Mundo,exportacao,151051.0
+2025,Mundo,producao,180634.0
+2025,Mundo,producao_arabica,95769.0
+2025,Mundo,producao_robusta,84865.0
 2025,Peru,consumo,300.0
 2025,Peru,estoque_final,21.0
 2025,Peru,exportacao,4546.0
 2025,Peru,producao,4764.0
 2025,Peru,producao_arabica,4764.0
 2025,Peru,producao_robusta,0.0
-2025,Philippines,consumo,6525.0
+2025,Philippines,consumo,6615.0
 2025,Philippines,estoque_final,300.0
 2025,Philippines,exportacao,0.0
 2025,Philippines,producao,450.0
@@ -3089,86 +3089,86 @@ ano,pais,variavel,mil_sacas
 2025,Uganda,producao,7095.0
 2025,Uganda,producao_arabica,1120.0
 2025,Uganda,producao_robusta,5975.0
-2025,United Kingdom,consumo,4570.0
+2025,United Kingdom,consumo,4200.0
 2025,United Kingdom,estoque_final,0.0
 2025,United Kingdom,exportacao,0.0
 2025,United Kingdom,producao,0.0
 2025,United Kingdom,producao_arabica,0.0
 2025,United Kingdom,producao_robusta,0.0
-2025,United States,consumo,25550.0
+2025,United States,consumo,24255.0
 2025,United States,estoque_final,5700.0
 2025,United States,exportacao,0.0
 2025,United States,producao,50.0
 2025,United States,producao_arabica,50.0
 2025,United States,producao_robusta,0.0
 2025,Vietnam,consumo,4900.0
-2025,Vietnam,estoque_final,689.0
-2025,Vietnam,exportacao,28500.0
+2025,Vietnam,estoque_final,839.0
+2025,Vietnam,exportacao,30100.0
 2025,Vietnam,producao,31700.0
 2025,Vietnam,producao_arabica,1200.0
 2025,Vietnam,producao_robusta,30500.0
 2026,Brazil,consumo,22390.0
-2026,Brazil,estoque_final,4425.0
+2026,Brazil,estoque_final,3420.0
 2026,Brazil,exportacao,49070.0
-2026,Brazil,producao,71900.0
-2026,Brazil,producao_arabica,47500.0
-2026,Brazil,producao_robusta,24400.0
-2026,Canada,consumo,5100.0
+2026,Brazil,producao,72500.0
+2026,Brazil,producao_arabica,49200.0
+2026,Brazil,producao_robusta,23300.0
+2026,Canada,consumo,5250.0
 2026,Canada,estoque_final,0.0
 2026,Canada,exportacao,0.0
 2026,Canada,producao,0.0
 2026,Canada,producao_arabica,0.0
 2026,Canada,producao_robusta,0.0
-2026,China,consumo,6750.0
-2026,China,estoque_final,400.0
-2026,China,exportacao,1200.0
+2026,China,consumo,6580.0
+2026,China,estoque_final,403.0
+2026,China,exportacao,1375.0
 2026,China,producao,1900.0
 2026,China,producao_arabica,1900.0
 2026,China,producao_robusta,0.0
 2026,Colombia,consumo,2200.0
-2026,Colombia,estoque_final,670.0
-2026,Colombia,exportacao,13400.0
+2026,Colombia,estoque_final,925.0
+2026,Colombia,exportacao,12640.0
 2026,Colombia,producao,13400.0
 2026,Colombia,producao_arabica,13400.0
 2026,Colombia,producao_robusta,0.0
 2026,Ethiopia,consumo,5000.0
-2026,Ethiopia,estoque_final,145.0
+2026,Ethiopia,estoque_final,150.0
 2026,Ethiopia,exportacao,7130.0
 2026,Ethiopia,producao,12100.0
 2026,Ethiopia,producao_arabica,12100.0
 2026,Ethiopia,producao_robusta,0.0
 2026,European Union,consumo,42500.0
-2026,European Union,estoque_final,9300.0
+2026,European Union,estoque_final,9303.0
 2026,European Union,exportacao,5700.0
 2026,European Union,producao,0.0
 2026,European Union,producao_arabica,0.0
 2026,European Union,producao_robusta,0.0
 2026,Guatemala,consumo,900.0
-2026,Guatemala,estoque_final,16.0
+2026,Guatemala,estoque_final,17.0
 2026,Guatemala,exportacao,3200.0
 2026,Guatemala,producao,3260.0
 2026,Guatemala,producao_arabica,3130.0
 2026,Guatemala,producao_robusta,130.0
 2026,Honduras,consumo,415.0
-2026,Honduras,estoque_final,707.0
+2026,Honduras,estoque_final,377.0
 2026,Honduras,exportacao,5503.0
 2026,Honduras,producao,6030.0
 2026,Honduras,producao_arabica,6030.0
 2026,Honduras,producao_robusta,0.0
-2026,India,consumo,1580.0
-2026,India,estoque_final,216.0
-2026,India,exportacao,6219.0
-2026,India,producao,6140.0
-2026,India,producao_arabica,1560.0
-2026,India,producao_robusta,4580.0
-2026,Indonesia,consumo,4830.0
-2026,Indonesia,estoque_final,671.0
-2026,Indonesia,exportacao,8050.0
-2026,Indonesia,producao,11380.0
-2026,Indonesia,producao_arabica,1380.0
+2026,India,consumo,1300.0
+2026,India,estoque_final,369.0
+2026,India,exportacao,6389.0
+2026,India,producao,6170.0
+2026,India,producao_arabica,1420.0
+2026,India,producao_robusta,4750.0
+2026,Indonesia,consumo,4820.0
+2026,Indonesia,estoque_final,473.0
+2026,Indonesia,exportacao,8330.0
+2026,Indonesia,producao,11350.0
+2026,Indonesia,producao_arabica,1350.0
 2026,Indonesia,producao_robusta,10000.0
-2026,Japan,consumo,6900.0
-2026,Japan,estoque_final,2300.0
+2026,Japan,consumo,6800.0
+2026,Japan,estoque_final,2176.0
 2026,Japan,exportacao,0.0
 2026,Japan,producao,0.0
 2026,Japan,producao_arabica,0.0
@@ -3180,17 +3180,17 @@ ano,pais,variavel,mil_sacas
 2026,"Korea, South",producao_arabica,0.0
 2026,"Korea, South",producao_robusta,0.0
 2026,Mexico,consumo,3240.0
-2026,Mexico,estoque_final,5.0
+2026,Mexico,estoque_final,40.0
 2026,Mexico,exportacao,3410.0
 2026,Mexico,producao,4135.0
 2026,Mexico,producao_arabica,3575.0
 2026,Mexico,producao_robusta,560.0
-2026,Mundo,consumo,179736.0
-2026,Mundo,estoque_final,26283.0
-2026,Mundo,exportacao,158874.0
-2026,Mundo,producao,189667.0
-2026,Mundo,producao_arabica,105867.0
-2026,Mundo,producao_robusta,83800.0
+2026,Mundo,consumo,179342.0
+2026,Mundo,estoque_final,25401.0
+2026,Mundo,exportacao,160839.0
+2026,Mundo,producao,191577.0
+2026,Mundo,producao_arabica,107757.0
+2026,Mundo,producao_robusta,83820.0
 2026,Peru,consumo,305.0
 2026,Peru,estoque_final,26.0
 2026,Peru,exportacao,4554.0
@@ -3215,7 +3215,7 @@ ano,pais,variavel,mil_sacas
 2026,Uganda,producao,7160.0
 2026,Uganda,producao_arabica,1135.0
 2026,Uganda,producao_robusta,6025.0
-2026,United Kingdom,consumo,4850.0
+2026,United Kingdom,consumo,4750.0
 2026,United Kingdom,estoque_final,0.0
 2026,United Kingdom,exportacao,0.0
 2026,United Kingdom,producao,0.0
@@ -3228,8 +3228,8 @@ ano,pais,variavel,mil_sacas
 2026,United States,producao_arabica,50.0
 2026,United States,producao_robusta,0.0
 2026,Vietnam,consumo,5000.0
-2026,Vietnam,estoque_final,489.0
-2026,Vietnam,exportacao,28950.0
-2026,Vietnam,producao,32500.0
-2026,Vietnam,producao_arabica,1100.0
-2026,Vietnam,producao_robusta,31400.0
+2026,Vietnam,estoque_final,689.0
+2026,Vietnam,exportacao,30500.0
+2026,Vietnam,producao,33200.0
+2026,Vietnam,producao_arabica,1200.0
+2026,Vietnam,producao_robusta,32000.0
