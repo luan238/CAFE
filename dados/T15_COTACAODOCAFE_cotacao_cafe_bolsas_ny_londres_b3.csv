@@ -31,3 +31,12 @@ data,bolsa,contrato,valor_bolsa,unidade_bolsa,rs_saca,variacao_pct
 2026-12-18,Londres robusta,Março/27,2779.0,US$/t,944.78,1.72
 2026-12-18,Nova York · arábica,Maio/27,278.55,c/lb,2087.74,3.09
 2026-12-18,Nova York · arábica,Março/27,286.3,c/lb,2145.83,2.58
+2026-12-21,B3 ICF arábica 4/5,Maio/2027,351.1,US$/saca,1986.59,0.53
+2026-12-21,B3 ICF arábica 4/5,Março/2027,358.95,US$/saca,2031.01,0.41
+2026-12-21,B3 ICF arábica 4/5,Setembro/2027,326.5,US$/saca,1847.4,-0.82
+2026-12-21,Londres robusta,Julho/27,2782.0,US$/t,944.47,1.05
+2026-12-21,Londres robusta,Maio/27,2795.0,US$/t,948.88,1.08
+2026-12-21,Londres robusta,Março/27,2812.0,US$/t,954.65,1.19
+2026-12-21,Nova York · arábica,Julho/27,272.75,c/lb,2041.38,0.0
+2026-12-21,Nova York · arábica,Maio/27,278.45,c/lb,2084.04,-0.04
+2026-12-21,Nova York · arábica,Março/27,286.35,c/lb,2143.17,0.02
