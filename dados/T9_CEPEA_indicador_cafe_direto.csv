@@ -45,3 +45,5 @@ data,produto,valor_rs_saca,variacao_dia_pct,variacao_mes_pct,valor_usd_saca
 2026-12-21,robusta,825.06,0.1,-5.81,145.76
 2026-12-22,arabica,1699.04,-0.31,2.63,300.44
 2026-12-22,robusta,825.45,0.05,-5.76,145.97
+2026-12-23,arabica,1737.0,2.23,4.93,307.49
+2026-12-23,robusta,834.29,1.07,-4.75,147.69
